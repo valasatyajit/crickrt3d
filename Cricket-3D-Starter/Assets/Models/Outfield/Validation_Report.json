@@ -1,0 +1,471 @@
+{
+  "file": "Cricket_Outfield.glb",
+  "file_size_bytes": 3165048,
+  "sha256": "4dad6f2255c0aed8134af71d4791c5404ed4538afbd77286b1069ea4462ceac3",
+  "pitch_file": "Cricket_Pitch.glb",
+  "pitch_sha256": "1fbdfdc753e96f961e57228ece7a399057bddfbcc640142d0592e2aaad8d4bbc",
+  "coordinate_system": "glTF right-handed; +Y up; +Z longitudinal; metres",
+  "triangle_count": 844,
+  "vertex_count": 600,
+  "edge_count": 1444,
+  "mesh_count": 1,
+  "material_slots": 1,
+  "bounds_min_xyz_m": [
+    -70.0,
+    0.0,
+    -75.0
+  ],
+  "bounds_max_xyz_m": [
+    70.0,
+    0.0,
+    75.0
+  ],
+  "bounds_size_xyz_m": [
+    140.0,
+    0.0,
+    150.0
+  ],
+  "node_pivot_xyz_m": [
+    0,
+    0,
+    0
+  ],
+  "mesh_checks": {
+    "flat_y_zero": true,
+    "face_normals_up": true,
+    "vertex_normals_up": true,
+    "unit_tangents_orthogonal": true,
+    "identity_node_transforms": true,
+    "used_vertices": 600,
+    "position_duplicates": 0,
+    "duplicate_faces": 0,
+    "degenerate_triangles": 0,
+    "degenerate_uv_triangles": 0,
+    "min_triangle_area_m2": 0.005404991081206845,
+    "mesh_connected_components": 1,
+    "euler_characteristic": 0,
+    "boundary_loops": 2,
+    "boundary_edge_count": 356,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "nonmanifold_vertices": 0,
+    "t_junctions": 0,
+    "union_overlap_area_m2": 0.0,
+    "symmetric_difference_from_expected_annulus_m2": 0.0
+  },
+  "integration_checks": {
+    "actual_pitch_boundary_segments": 60,
+    "exact_matched_segments": 60,
+    "opposite_boundary_face_orientation": true,
+    "pitch_footprint_symmetric_difference_m2": 0.0,
+    "coplanar_interior_overlap_m2": 0.0,
+    "combined_coverage_difference_from_outer_oval_m2": 0.0,
+    "shared_boundary_length_m": 53.2335991859436,
+    "field_surface_area_m2": 16403.057473886165
+  },
+  "textures": [
+    {
+      "name": "Outfield_Grass_BaseColor",
+      "width_px": 1024,
+      "height_px": 1024,
+      "bytes": 2701240,
+      "sha256": "34b17812e564e0efe3f675aaf89c27bc6f5476a6dbcd1d3b14dc2b4fc9176c75"
+    },
+    {
+      "name": "Outfield_Grass_Normal",
+      "width_px": 512,
+      "height_px": 512,
+      "bytes": 292491,
+      "sha256": "4a46d5ea08a7aed56bba3bc97b675890169193514e373a310b9f61c12f4dcb54"
+    },
+    {
+      "name": "Outfield_Grass_MetallicRoughness",
+      "width_px": 512,
+      "height_px": 512,
+      "bytes": 125420,
+      "sha256": "3c943842c9a31cc1cbb0ff8b4c185c8b6babeb2e5efbeb4479e7ca44f9845e15"
+    }
+  ],
+  "base_color_opposite_border_pixels_identical": true,
+  "uv_tile_metres": 2.8,
+  "sampler_wrap_s": "REPEAT",
+  "sampler_wrap_t": "REPEAT",
+  "material": {
+    "name": "Mown_Natural_Grass",
+    "metallic_factor": 0,
+    "roughness_factor": 1,
+    "roughness_texture_range": [
+      0.7803921568627451,
+      0.9254901960784314
+    ],
+    "normal_scale": 0.6,
+    "alpha_mode": "OPAQUE",
+    "base_color_uses_vertex_color_for_mowing": true
+  },
+  "no_animations": true,
+  "no_skins": true,
+  "no_cameras": true,
+  "no_external_buffers": true,
+  "no_extensions": true,
+  "no_baked_physics": true,
+  "outer_boundary": {
+    "vertex_count": 296,
+    "measured_perimeter_m": 455.64944561895123,
+    "ideal_ellipse_perimeter_m": 455.6663583133879,
+    "max_midpoint_radial_chord_deviation_m": 0.01003825062581175,
+    "measured_enclosed_area_m2": 16490.898718332683,
+    "ideal_ellipse_enclosed_area_m2": 16493.361431346413,
+    "reference_points": [
+      {
+        "angle_degrees": 0,
+        "ideal_xyz_m": [
+          70.0,
+          0.0,
+          0.0
+        ],
+        "nearest_mesh_vertex_xyz_m": [
+          70.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "angle_degrees": 45,
+        "ideal_xyz_m": [
+          49.49747468305833,
+          0.0,
+          53.03300858899106
+        ],
+        "nearest_mesh_vertex_xyz_m": [
+          49.497474670410156,
+          0.0,
+          53.03300857543945
+        ]
+      },
+      {
+        "angle_degrees": 90,
+        "ideal_xyz_m": [
+          4.2862637970157365e-15,
+          0.0,
+          75.0
+        ],
+        "nearest_mesh_vertex_xyz_m": [
+          0.0,
+          0.0,
+          75.0
+        ]
+      },
+      {
+        "angle_degrees": 135,
+        "ideal_xyz_m": [
+          -49.49747468305832,
+          0.0,
+          53.033008588991066
+        ],
+        "nearest_mesh_vertex_xyz_m": [
+          -49.497474670410156,
+          0.0,
+          53.03300857543945
+        ]
+      },
+      {
+        "angle_degrees": 180,
+        "ideal_xyz_m": [
+          -70.0,
+          0.0,
+          9.184850993605149e-15
+        ],
+        "nearest_mesh_vertex_xyz_m": [
+          -70.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "angle_degrees": 225,
+        "ideal_xyz_m": [
+          -49.497474683058336,
+          0.0,
+          -53.03300858899106
+        ],
+        "nearest_mesh_vertex_xyz_m": [
+          -49.497474670410156,
+          0.0,
+          -53.03300857543945
+        ]
+      },
+      {
+        "angle_degrees": 270,
+        "ideal_xyz_m": [
+          -1.2858791391047208e-14,
+          0.0,
+          -75.0
+        ],
+        "nearest_mesh_vertex_xyz_m": [
+          0.0,
+          0.0,
+          -75.0
+        ]
+      },
+      {
+        "angle_degrees": 315,
+        "ideal_xyz_m": [
+          49.497474683058314,
+          0.0,
+          -53.03300858899107
+        ],
+        "nearest_mesh_vertex_xyz_m": [
+          49.497474670410156,
+          0.0,
+          -53.03300857543945
+        ]
+      }
+    ]
+  },
+  "opening": {
+    "vertex_count": 60,
+    "surface_y_m": 0,
+    "x_bounds_m": [
+      -1.9299999475479126,
+      1.9299999475479126
+    ],
+    "z_bounds_m": [
+      -11.378399848937988,
+      11.378399848937988
+    ],
+    "perimeter_m": 53.2335991859436,
+    "area_m2": 87.84124444651798
+  },
+  "khronos_gltf_validator": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "numHints": 0,
+    "messages": [],
+    "truncated": false
+  },
+  "three_js_software_webgl": [
+    {
+      "view": "full_top",
+      "integratedPitch": false,
+      "bounds": {
+        "min": [
+          -70,
+          0,
+          -75
+        ],
+        "max": [
+          70,
+          0,
+          75
+        ],
+        "size": [
+          140,
+          0,
+          150
+        ],
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      "render": {
+        "calls": 1,
+        "triangles": 844
+      },
+      "errors": []
+    },
+    {
+      "view": "integrated_top",
+      "integratedPitch": true,
+      "bounds": {
+        "min": [
+          -70,
+          0,
+          -75
+        ],
+        "max": [
+          70,
+          0,
+          75
+        ],
+        "size": [
+          140,
+          0,
+          150
+        ],
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      "render": {
+        "calls": 3,
+        "triangles": 1292
+      },
+      "errors": []
+    },
+    {
+      "view": "integrated_angle",
+      "integratedPitch": true,
+      "bounds": {
+        "min": [
+          -70,
+          0,
+          -75
+        ],
+        "max": [
+          70,
+          0,
+          75
+        ],
+        "size": [
+          140,
+          0,
+          150
+        ],
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      "render": {
+        "calls": 3,
+        "triangles": 1292
+      },
+      "errors": []
+    },
+    {
+      "view": "seam_plan",
+      "integratedPitch": true,
+      "bounds": {
+        "min": [
+          -70,
+          0,
+          -75
+        ],
+        "max": [
+          70,
+          0,
+          75
+        ],
+        "size": [
+          140,
+          0,
+          150
+        ],
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      "render": {
+        "calls": 3,
+        "triangles": 1292
+      },
+      "errors": []
+    },
+    {
+      "view": "seam_close",
+      "integratedPitch": true,
+      "bounds": {
+        "min": [
+          -70,
+          0,
+          -75
+        ],
+        "max": [
+          70,
+          0,
+          75
+        ],
+        "size": [
+          140,
+          0,
+          150
+        ],
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      "render": {
+        "calls": 3,
+        "triangles": 1292
+      },
+      "errors": []
+    },
+    {
+      "view": "grass_detail",
+      "integratedPitch": false,
+      "bounds": {
+        "min": [
+          -70,
+          0,
+          -75
+        ],
+        "max": [
+          70,
+          0,
+          75
+        ],
+        "size": [
+          140,
+          0,
+          150
+        ],
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      "render": {
+        "calls": 1,
+        "triangles": 844
+      },
+      "errors": []
+    },
+    {
+      "view": "low",
+      "integratedPitch": true,
+      "bounds": {
+        "min": [
+          -70,
+          0,
+          -75
+        ],
+        "max": [
+          70,
+          0,
+          75
+        ],
+        "size": [
+          140,
+          0,
+          150
+        ],
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      "render": {
+        "calls": 3,
+        "triangles": 1292
+      },
+      "errors": []
+    }
+  ],
+  "limitations": [
+    "No Unity Editor import was performed.",
+    "No target-device performance, actual gameplay, rolling-ball physics or collider behavior was tested.",
+    "The separately delivered pitch must be placed to fill the central opening."
+  ]
+}

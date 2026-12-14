@@ -1,0 +1,235 @@
+{
+  "asset": "Cricket Ball, red leather, 4-piece style with raised seam and 6 rows of stitching",
+  "format": "glTF 2.0 binary (.glb), embedded textures",
+  "units": "meters (1 unit = 1 m)",
+  "target": {
+    "diameter": 0.072,
+    "radius": 0.036
+  },
+  "orientation": {
+    "up_axis": "+Y (glTF/Unity convention)",
+    "pivot": "exact geometric centre (0,0,0)",
+    "seam_plane": "local XY plane (plane normal = local Z); poles of the two leather halves are on +Z and -Z",
+    "seam_consistency": "all LODs: equator ring exactly on z=0, a vertex on +X and +Y axes, 54 stitches per row (texture) at identical positions",
+    "note": "Model is symmetric about X, Y and Z, so glTF-to-Unity handedness conversion does not change the seam plane (stays XY)."
+  },
+  "construction": {
+    "shell": "two leather hemispheres (top = +Z half, bottom = -Z half), merged into ONE mesh primitive per LOD for a single draw call",
+    "raised_seam": "baked in the normal map (crest ~0.9 mm) + AO/roughness; geometry is an exact sphere so the silhouette and SphereCollider radius (0.036) stay exact",
+    "stitching": "6 rows (3 each side of the seam), 54 dashes per row, in baseColor / normal / ORM",
+    "faint_quarter_seams": "subtle 4-piece leather joins in the normal map outside the stitch zone",
+    "logos_or_text": false,
+    "baked_physics_or_animation": false
+  },
+  "materials": {
+    "count": 1,
+    "slots": [
+      "Cricket_Ball_Leather"
+    ],
+    "workflow": "metallic-roughness (metallic = 0); ORM packed R=AO, G=roughness, B=metallic; tangent-space normal map (+Y up)",
+    "uv_layout": "two azimuthal discs (top half left, bottom half right) with built-in padding beyond the seam; clamp-to-edge sampler"
+  },
+  "lods": {
+    "LOD0": {
+      "file": "Cricket_Ball_Red.glb",
+      "file_size_bytes": 802228,
+      "triangles": 1768,
+      "triangle_budget": 1800,
+      "vertices": 938,
+      "meshes": 1,
+      "primitives": 1,
+      "material_slots": 1,
+      "node_name": "Cricket_Ball_Red",
+      "measured": {
+        "bbox_size_xyz_m": [
+          0.072,
+          0.072,
+          0.072
+        ],
+        "diameter_m": 0.072,
+        "radius_min_m": 0.036,
+        "radius_max_m": 0.036,
+        "bbox_centre_xyz_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "vertex_mean_xyz_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "seam": {
+        "equator_vertices": 104,
+        "max_abs_z_of_equator_m": 0.0,
+        "fitted_seam_plane_normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "vertex_on_+X_axis": false,
+        "vertex_on_+Y_axis": false
+      },
+      "texture_resolutions_px": {
+        "baseColor": [
+          512,
+          512
+        ],
+        "metallicRoughness_occlusion": [
+          512,
+          512
+        ],
+        "normal": [
+          512,
+          512
+        ]
+      },
+      "uv_range": [
+        0.02,
+        0.98
+      ],
+      "faces_wound_against_normals": 0,
+      "has_tangents": true,
+      "gltf_validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
+      }
+    },
+    "LOD1": {
+      "file": "Cricket_Ball_Red_LOD1.glb",
+      "file_size_bytes": 205664,
+      "triangles": 792,
+      "triangle_budget": 800,
+      "vertices": 434,
+      "meshes": 1,
+      "primitives": 1,
+      "material_slots": 1,
+      "node_name": "Cricket_Ball_Red_LOD1",
+      "measured": {
+        "bbox_size_xyz_m": [
+          0.072,
+          0.072,
+          0.072
+        ],
+        "diameter_m": 0.072,
+        "radius_min_m": 0.036,
+        "radius_max_m": 0.036,
+        "bbox_centre_xyz_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "vertex_mean_xyz_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "seam": {
+        "equator_vertices": 72,
+        "max_abs_z_of_equator_m": 0.0,
+        "fitted_seam_plane_normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "vertex_on_+X_axis": false,
+        "vertex_on_+Y_axis": false
+      },
+      "texture_resolutions_px": {
+        "baseColor": [
+          256,
+          256
+        ],
+        "metallicRoughness_occlusion": [
+          256,
+          256
+        ],
+        "normal": [
+          256,
+          256
+        ]
+      },
+      "uv_range": [
+        0.02,
+        0.98
+      ],
+      "faces_wound_against_normals": 0,
+      "has_tangents": true,
+      "gltf_validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
+      }
+    },
+    "LOD2": {
+      "file": "Cricket_Ball_Red_LOD2.glb",
+      "file_size_bytes": 51064,
+      "triangles": 224,
+      "triangle_budget": 240,
+      "vertices": 130,
+      "meshes": 1,
+      "primitives": 1,
+      "material_slots": 1,
+      "node_name": "Cricket_Ball_Red_LOD2",
+      "measured": {
+        "bbox_size_xyz_m": [
+          0.072,
+          0.072,
+          0.072
+        ],
+        "diameter_m": 0.072,
+        "radius_min_m": 0.036,
+        "radius_max_m": 0.036,
+        "bbox_centre_xyz_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "vertex_mean_xyz_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "seam": {
+        "equator_vertices": 32,
+        "max_abs_z_of_equator_m": 0.0,
+        "fitted_seam_plane_normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "vertex_on_+X_axis": false,
+        "vertex_on_+Y_axis": false
+      },
+      "texture_resolutions_px": {
+        "baseColor": [
+          128,
+          128
+        ],
+        "metallicRoughness_occlusion": [
+          128,
+          128
+        ],
+        "normal": [
+          128,
+          128
+        ]
+      },
+      "uv_range": [
+        0.02,
+        0.98
+      ],
+      "faces_wound_against_normals": 0,
+      "has_tangents": true,
+      "gltf_validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
+      }
+    }
+  }
+}

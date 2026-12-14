@@ -1,0 +1,481 @@
+{
+  "file": "Cricket_Boundary_Rope.glb",
+  "file_size_bytes": 878612,
+  "sha256": "2b025b46fc6fd1a29e5d7bd32f60d1b75e171c31dd36958f622150af06cd9779",
+  "coordinate_system": "glTF right-handed, +Y up, +Z longitudinal, metres",
+  "triangle_count": 3968,
+  "raw_uv_vertex_count": 4464,
+  "welded_position_vertex_count": 1984,
+  "welded_edge_count": 5952,
+  "mesh_count": 1,
+  "material_slots": 1,
+  "bounds_min_xyz_m": [
+    -65.03250122070312,
+    0.0,
+    -70.03250122070312
+  ],
+  "bounds_max_xyz_m": [
+    65.03250122070312,
+    0.06499999761581421,
+    70.03250122070312
+  ],
+  "bounds_size_xyz_m": [
+    130.06500244140625,
+    0.06499999761581421,
+    140.06500244140625
+  ],
+  "root_pivot_xyz_m": [
+    0,
+    0,
+    0
+  ],
+  "cross_section": {
+    "nominal_diameter_m": 0.065,
+    "nominal_radius_m": 0.0325,
+    "radial_segments": 8,
+    "minimum_y_m": 0.0,
+    "maximum_y_m": 0.06499999761581421,
+    "measured_max_radius_error_m": 5.984472112474659e-06,
+    "ground_contact_edges": 248,
+    "signed_welded_tube_volume_m3": 1.2673628099178424
+  },
+  "topology_checks": {
+    "exact_position_welded_connected_components": 1,
+    "euler_characteristic": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "nonmanifold_vertices": 0,
+    "degenerate_triangles": 0,
+    "degenerate_uv_triangles": 0,
+    "minimum_triangle_area_m2": 0.02046952574399205,
+    "duplicate_welded_faces": 0,
+    "t_junctions_3d": 0,
+    "normals_match_at_all_duplicate_positions": true,
+    "tangents_match_at_all_duplicate_positions": true,
+    "uv_modulo_repeat_max_error": 0.0,
+    "full_loop_texture_repeats": 1039.0,
+    "uv_u_min_max": [
+      0.0,
+      5.314092636108398
+    ],
+    "uv_v_min_max": [
+      0.0,
+      1.0
+    ]
+  },
+  "outfield_integration": {
+    "checked_file": "Cricket_Outfield.glb",
+    "checked_sha256": "4dad6f2255c0aed8134af71d4791c5404ed4538afbd77286b1069ea4462ceac3",
+    "matching_root_transforms": "identity in source glTF files",
+    "rope_footprint_inside_field_annulus": true,
+    "min_outer_edge_clearance_approx_m": 4.9546314177434505,
+    "ground_surface_y_m": 0,
+    "outfield_included_in_rope_glb": false
+  },
+  "textures": [
+    {
+      "name": "Boundary_Rope_BaseColor",
+      "width_px": 512,
+      "height_px": 512,
+      "bytes": 220283,
+      "sha256": "729b060f9cce88d6b1fc00d9db920db5656f0363f0939788ba32534504355a23"
+    },
+    {
+      "name": "Boundary_Rope_Normal",
+      "width_px": 512,
+      "height_px": 512,
+      "bytes": 418133,
+      "sha256": "b6a70231867d7a28f7a6583c9a728e9195d021d58103aa74e077cf940ae0ff04"
+    }
+  ],
+  "texture_wrapping": "REPEAT U and V",
+  "normal_map": "tangent space",
+  "seam_statistics": {
+    "Boundary_Rope_BaseColor": {
+      "0": {
+        "wrapped_jump_mean": 0.0,
+        "ordinary_adjacent_mean": 1.2792064171559034
+      },
+      "1": {
+        "wrapped_jump_mean": 0.0,
+        "ordinary_adjacent_mean": 1.6201968158838878
+      }
+    },
+    "Boundary_Rope_Normal": {
+      "0": {
+        "wrapped_jump_mean": 2.9856770833333335,
+        "ordinary_adjacent_mean": 3.5921370474559686
+      },
+      "1": {
+        "wrapped_jump_mean": 3.3098958333333335,
+        "ordinary_adjacent_mean": 5.91602709148728
+      }
+    }
+  },
+  "base_color_mean_srgb_8bit": [
+    215.89802169799805,
+    212.9059600830078,
+    202.9153938293457
+  ],
+  "base_color_opposite_edges_equal": true,
+  "material": {
+    "name": "Off_White_Braided_Fiber",
+    "metallic_factor": 0,
+    "roughness_factor": 0.92,
+    "normal_scale": 0.8,
+    "alpha_mode": "OPAQUE"
+  },
+  "no_animations": true,
+  "no_skins": true,
+  "no_cameras": true,
+  "no_extensions": true,
+  "no_external_buffers": true,
+  "no_baked_physics_or_triggers": true,
+  "centerline": {
+    "semi_axis_x_m": 65,
+    "semi_axis_z_m": 70,
+    "diameter_x_m": 130,
+    "diameter_z_m": 140,
+    "plane_y_m": 0.0325,
+    "equation": "(x/65)^2 + (z/70)^2 = 1",
+    "sample_count": 248,
+    "polygon_perimeter_m": 424.24911876402956,
+    "ideal_ellipse_perimeter_m": 424.2604648127211,
+    "segment_length_range_m": [
+      1.6467796554374632,
+      1.7734127120663874
+    ],
+    "maximum_radial_midpoint_deviation_m": 0.005614449563551591,
+    "maximum_centerline_ellipse_equation_error": 1.083337737295409e-07,
+    "references": [
+      {
+        "angle_degrees": 0,
+        "ideal_centerline_xyz_m": [
+          65.0,
+          0.0325,
+          0.0
+        ],
+        "closest_polygon_centerline_xyz_m": [
+          65.0,
+          0.0325,
+          0.0
+        ]
+      },
+      {
+        "angle_degrees": 45,
+        "ideal_centerline_xyz_m": [
+          45.96194077712559,
+          0.0325,
+          49.49747468305832
+        ],
+        "closest_polygon_centerline_xyz_m": [
+          45.96194076538086,
+          0.0325,
+          49.497474670410156
+        ]
+      },
+      {
+        "angle_degrees": 90,
+        "ideal_centerline_xyz_m": [
+          3.980102097228898e-15,
+          0.0325,
+          70.0
+        ],
+        "closest_polygon_centerline_xyz_m": [
+          0.0,
+          0.0325,
+          70.0
+        ]
+      },
+      {
+        "angle_degrees": 135,
+        "ideal_centerline_xyz_m": [
+          -45.961940777125584,
+          0.0325,
+          49.49747468305833
+        ],
+        "closest_polygon_centerline_xyz_m": [
+          -45.96194076538086,
+          0.0325,
+          49.497474670410156
+        ]
+      },
+      {
+        "angle_degrees": 180,
+        "ideal_centerline_xyz_m": [
+          -65.0,
+          0.0325,
+          8.572527594031473e-15
+        ],
+        "closest_polygon_centerline_xyz_m": [
+          -65.0,
+          0.0325,
+          0.0
+        ]
+      },
+      {
+        "angle_degrees": 225,
+        "ideal_centerline_xyz_m": [
+          -45.9619407771256,
+          0.0325,
+          -49.49747468305832
+        ],
+        "closest_polygon_centerline_xyz_m": [
+          -45.96194076538086,
+          0.0325,
+          -49.497474670410156
+        ]
+      },
+      {
+        "angle_degrees": 270,
+        "ideal_centerline_xyz_m": [
+          -1.1940306291686693e-14,
+          0.0325,
+          -70.0
+        ],
+        "closest_polygon_centerline_xyz_m": [
+          0.0,
+          0.0325,
+          -70.0
+        ]
+      },
+      {
+        "angle_degrees": 315,
+        "ideal_centerline_xyz_m": [
+          45.96194077712558,
+          0.0325,
+          -49.497474683058336
+        ],
+        "closest_polygon_centerline_xyz_m": [
+          45.96194076538086,
+          0.0325,
+          -49.497474670410156
+        ]
+      }
+    ]
+  },
+  "khronos_gltf_validator": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "numHints": 0,
+    "messages": [],
+    "truncated": false
+  },
+  "three_js_software_webgl": [
+    {
+      "view": "overview",
+      "context": false,
+      "bounds": {
+        "min": [
+          -65.03250122070312,
+          0,
+          -70.03250122070312
+        ],
+        "max": [
+          65.03250122070312,
+          0.06499999761581421,
+          70.03250122070312
+        ],
+        "size": [
+          130.06500244140625,
+          0.06499999761581421,
+          140.06500244140625
+        ]
+      },
+      "render": {
+        "calls": 1,
+        "triangles": 3968
+      },
+      "errors": []
+    },
+    {
+      "view": "field_top",
+      "context": true,
+      "bounds": {
+        "min": [
+          -65.03250122070312,
+          0,
+          -70.03250122070312
+        ],
+        "max": [
+          65.03250122070312,
+          0.06499999761581421,
+          70.03250122070312
+        ],
+        "size": [
+          130.06500244140625,
+          0.06499999761581421,
+          140.06500244140625
+        ]
+      },
+      "render": {
+        "calls": 4,
+        "triangles": 5260
+      },
+      "errors": []
+    },
+    {
+      "view": "field_angle",
+      "context": true,
+      "bounds": {
+        "min": [
+          -65.03250122070312,
+          0,
+          -70.03250122070312
+        ],
+        "max": [
+          65.03250122070312,
+          0.06499999761581421,
+          70.03250122070312
+        ],
+        "size": [
+          130.06500244140625,
+          0.06499999761581421,
+          140.06500244140625
+        ]
+      },
+      "render": {
+        "calls": 4,
+        "triangles": 5260
+      },
+      "errors": []
+    },
+    {
+      "view": "macro",
+      "context": false,
+      "bounds": {
+        "min": [
+          -65.03250122070312,
+          0,
+          -70.03250122070312
+        ],
+        "max": [
+          65.03250122070312,
+          0.06499999761581421,
+          70.03250122070312
+        ],
+        "size": [
+          130.06500244140625,
+          0.06499999761581421,
+          140.06500244140625
+        ]
+      },
+      "render": {
+        "calls": 1,
+        "triangles": 3968
+      },
+      "errors": []
+    },
+    {
+      "view": "join",
+      "context": false,
+      "bounds": {
+        "min": [
+          -65.03250122070312,
+          0,
+          -70.03250122070312
+        ],
+        "max": [
+          65.03250122070312,
+          0.06499999761581421,
+          70.03250122070312
+        ],
+        "size": [
+          130.06500244140625,
+          0.06499999761581421,
+          140.06500244140625
+        ]
+      },
+      "render": {
+        "calls": 1,
+        "triangles": 3968
+      },
+      "errors": []
+    },
+    {
+      "view": "join_other",
+      "context": false,
+      "bounds": {
+        "min": [
+          -65.03250122070312,
+          0,
+          -70.03250122070312
+        ],
+        "max": [
+          65.03250122070312,
+          0.06499999761581421,
+          70.03250122070312
+        ],
+        "size": [
+          130.06500244140625,
+          0.06499999761581421,
+          140.06500244140625
+        ]
+      },
+      "render": {
+        "calls": 1,
+        "triangles": 3968
+      },
+      "errors": []
+    },
+    {
+      "view": "context_close",
+      "context": true,
+      "bounds": {
+        "min": [
+          -65.03250122070312,
+          0,
+          -70.03250122070312
+        ],
+        "max": [
+          65.03250122070312,
+          0.06499999761581421,
+          70.03250122070312
+        ],
+        "size": [
+          130.06500244140625,
+          0.06499999761581421,
+          140.06500244140625
+        ]
+      },
+      "render": {
+        "calls": 2,
+        "triangles": 4812
+      },
+      "errors": []
+    },
+    {
+      "view": "contact",
+      "context": true,
+      "bounds": {
+        "min": [
+          -65.03250122070312,
+          0,
+          -70.03250122070312
+        ],
+        "max": [
+          65.03250122070312,
+          0.06499999761581421,
+          70.03250122070312
+        ],
+        "size": [
+          130.06500244140625,
+          0.06499999761581421,
+          140.06500244140625
+        ]
+      },
+      "render": {
+        "calls": 2,
+        "triangles": 4812
+      },
+      "errors": []
+    }
+  ],
+  "limitations": [
+    "No Unity Editor import was performed.",
+    "No mobile-device/performance or gameplay boundary testing was performed.",
+    "Outfield and pitch were used only as preview and fit context; neither is in the GLB."
+  ]
+}

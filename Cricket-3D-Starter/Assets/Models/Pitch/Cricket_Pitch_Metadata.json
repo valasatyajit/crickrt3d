@@ -1,0 +1,388 @@
+{
+  "asset": "Regulation-sized cricket pitch with flush crease markings",
+  "units": "metres",
+  "coordinate_system": "glTF right-handed, +Y up, longitudinal pitch axis Z, source scene root at world origin; place root at identity in Unity and verify importer axis conversion",
+  "pivot_xyz_m": [
+    0,
+    0,
+    0
+  ],
+  "surface_y_m": 0,
+  "nominal_pitch": {
+    "length_between_bowling_creases_m": 20.1168,
+    "width_m": 3.048,
+    "x_bounds_m": [
+      -1.524,
+      1.524
+    ],
+    "z_bounds_m": [
+      -10.0584,
+      10.0584
+    ],
+    "wicket_centres_xyz_m": [
+      [
+        0,
+        0,
+        -10.0584
+      ],
+      [
+        0,
+        0,
+        10.0584
+      ]
+    ],
+    "wicket_centre_spacing_m": 20.1168,
+    "note": "Pitch side bounds are reference/imaginary bounds, not additional painted touchlines."
+  },
+  "full_prepared_surface": {
+    "width_m": 3.86,
+    "length_m": 22.7568,
+    "x_bounds_m": [
+      -1.93,
+      1.93
+    ],
+    "z_bounds_m": [
+      -11.3784,
+      11.3784
+    ],
+    "additional_width_each_side_m": 0.406,
+    "additional_length_each_end_m": 1.32,
+    "reason": "Flat apron outside the nominal pitch keeps 3.66 m popping marks and full 2.44 m return creases on the surface; the nominal pitch dimensions above are unchanged."
+  },
+  "marking_conventions": {
+    "paint_width_m": 0.03,
+    "bowling_and_popping_measurement": "The crease coordinate is the back edge of the paint. The paint extends 0.03 m towards the centre of the pitch.",
+    "return_measurement": "The reference is the inside edge at x = \u00b11.32 m. Paint extends 0.03 m outward from this edge.",
+    "popping_painted_minimum_each_side_m": 1.83,
+    "return_painted_minimum_from_popping_m": 2.44,
+    "markings_flush_at_y_m": 0,
+    "outside_markings": "No format-specific wide guidelines or protected-area indicators are included."
+  },
+  "crease_coordinates": {
+    "positive_Z": {
+      "wicket_centre_xyz_m": [
+        0,
+        0,
+        10.0584
+      ],
+      "bowling": {
+        "reference_back_edge_z_m": 10.0584,
+        "painted_x_range_m": [
+          -1.32,
+          1.32
+        ],
+        "painted_z_range_m": [
+          10.0284,
+          10.0584
+        ],
+        "reference_edge_length_m": 2.64
+      },
+      "popping": {
+        "reference_back_edge_z_m": 8.8384,
+        "painted_x_range_m": [
+          -1.83,
+          1.83
+        ],
+        "painted_z_range_m": [
+          8.8084,
+          8.8384
+        ],
+        "reference_edge_length_m": 3.66,
+        "offset_from_bowling_back_edge_m": 1.22
+      },
+      "return": {
+        "reference_inside_edges_x_m": [
+          -1.32,
+          1.32
+        ],
+        "negative_x_paint_range_m": [
+          -1.35,
+          -1.32
+        ],
+        "positive_x_paint_range_m": [
+          1.32,
+          1.35
+        ],
+        "painted_z_range_m": [
+          8.8384,
+          11.2784
+        ],
+        "painted_length_m": 2.44
+      }
+    },
+    "negative_Z": {
+      "wicket_centre_xyz_m": [
+        0,
+        0,
+        -10.0584
+      ],
+      "bowling": {
+        "reference_back_edge_z_m": -10.0584,
+        "painted_x_range_m": [
+          -1.32,
+          1.32
+        ],
+        "painted_z_range_m": [
+          -10.0584,
+          -10.0284
+        ],
+        "reference_edge_length_m": 2.64
+      },
+      "popping": {
+        "reference_back_edge_z_m": -8.8384,
+        "painted_x_range_m": [
+          -1.83,
+          1.83
+        ],
+        "painted_z_range_m": [
+          -8.8384,
+          -8.8084
+        ],
+        "reference_edge_length_m": 3.66,
+        "offset_from_bowling_back_edge_m": 1.22
+      },
+      "return": {
+        "reference_inside_edges_x_m": [
+          -1.32,
+          1.32
+        ],
+        "negative_x_paint_range_m": [
+          -1.35,
+          -1.32
+        ],
+        "positive_x_paint_range_m": [
+          1.32,
+          1.35
+        ],
+        "painted_z_range_m": [
+          -11.2784,
+          -8.8384
+        ],
+        "painted_length_m": 2.44
+      }
+    }
+  },
+  "geometry": {
+    "triangle_budget": 500,
+    "triangle_count": 448,
+    "shared_position_vertices": 255,
+    "material_slots": 2,
+    "meshes": 1,
+    "primitives": 2,
+    "triangles_by_material": {
+      "soil": 352,
+      "chalk": 96
+    },
+    "surface_topology": "single flat partitioned surface; chalk cells and soil cells share edges without overlapping or height offsets",
+    "normal": "(0,1,0) for every vertex",
+    "physics": "not included",
+    "animations": "not included",
+    "stumps_balls_players_stadium": "not included",
+    "encoded_bounds_m": {
+      "min": [
+        -1.9299999475479126,
+        0.0,
+        -11.378399848937988
+      ],
+      "max": [
+        1.9299999475479126,
+        0.0,
+        11.378399848937988
+      ],
+      "size": [
+        3.859999895095825,
+        0.0,
+        22.756799697875977
+      ]
+    }
+  },
+  "materials_and_textures": {
+    "materials": [
+      {
+        "name": "Dry_Rolled_Soil",
+        "metallic_factor": 0,
+        "roughness_factor": 1,
+        "uses_normal_map": true
+      },
+      {
+        "name": "Matte_White_Crease",
+        "metallic_factor": 0,
+        "roughness_factor": 0.92,
+        "uses_normal_map": true
+      }
+    ],
+    "textures_embedded_png": [
+      {
+        "name": "Pitch_Soil_BaseColor",
+        "width_px": 1024,
+        "height_px": 1024,
+        "encoded_bytes": 2051563,
+        "sha256": "1936b3e1e4ae90aa498bc262cc0bb4c5e247d99d6d0f1f5649844ea82af35e8f"
+      },
+      {
+        "name": "Pitch_Soil_Normal",
+        "width_px": 512,
+        "height_px": 512,
+        "encoded_bytes": 304829,
+        "sha256": "341da33d5f3e31d2f25e8703252d5686c88b5387132a038d267e8b5901c47bc2"
+      },
+      {
+        "name": "Pitch_Soil_MetallicRoughness",
+        "width_px": 512,
+        "height_px": 512,
+        "encoded_bytes": 133363,
+        "sha256": "de290d67855c944db70609f636c3304debad83cc1d20db58815acb6a79c9d399"
+      },
+      {
+        "name": "Crease_Chalk_BaseColor",
+        "width_px": 256,
+        "height_px": 256,
+        "encoded_bytes": 35610,
+        "sha256": "69f63217b896525afb87e6db45018481715073a1e6047562bb867472f82a9788"
+      }
+    ],
+    "uv_world_tile_m": 2.4,
+    "uv_wrap_s": "REPEAT",
+    "uv_wrap_t": "REPEAT",
+    "colour_space": "base colour maps in sRGB; normal and metallic-roughness maps in linear space; roughness in green and metallic in blue",
+    "textures_limit_px": 1024
+  },
+  "unity_integration": {
+    "guide": "See README_Unity.md. Keep pitch root at unit scale and identity rotation/position if using the coordinates directly. Add collision and all physics properties in Unity, not in the GLB.",
+    "collision_example": "A game-authored thin BoxCollider with its top at y=0 can supply one uninterrupted collision surface; configure dimensions, friction, bounce and wear in the game."
+  },
+  "verification": {
+    "khronos_gltf_validator": {
+      "version": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "hints": 0
+    },
+    "independently_measured_pitch_width_m": 3.0480000972747803,
+    "independently_measured_wicket_spacing_m": 20.11680030822754,
+    "analysed_marking_edges": {
+      "positive_Z": {
+        "wicket_centre_m": [
+          0,
+          0,
+          10.0584
+        ],
+        "bowling_crease_back_edge_z_m": 10.0584,
+        "bowling_crease_endpoints_x_m": [
+          -1.32,
+          1.32
+        ],
+        "bowling_crease_length_m": 2.64,
+        "popping_crease_back_edge_z_m": 8.8384,
+        "popping_crease_endpoints_x_m": [
+          -1.83,
+          1.83
+        ],
+        "popping_crease_length_m": 3.66,
+        "popping_offset_m": 1.2200000000000006,
+        "return_creases": [
+          {
+            "side": "negative_X",
+            "inside_edge_x_m": -1.32,
+            "paint_x_range_m": [
+              -1.35,
+              -1.32
+            ],
+            "paint_z_range_m": [
+              8.8384,
+              11.2784
+            ],
+            "length_m": 2.4399999999999995
+          },
+          {
+            "side": "positive_X",
+            "inside_edge_x_m": 1.32,
+            "paint_x_range_m": [
+              1.32,
+              1.35
+            ],
+            "paint_z_range_m": [
+              8.8384,
+              11.2784
+            ],
+            "length_m": 2.4399999999999995
+          }
+        ]
+      },
+      "negative_Z": {
+        "wicket_centre_m": [
+          0,
+          0,
+          -10.0584
+        ],
+        "bowling_crease_back_edge_z_m": -10.0584,
+        "bowling_crease_endpoints_x_m": [
+          -1.32,
+          1.32
+        ],
+        "bowling_crease_length_m": 2.64,
+        "popping_crease_back_edge_z_m": -8.8384,
+        "popping_crease_endpoints_x_m": [
+          -1.83,
+          1.83
+        ],
+        "popping_crease_length_m": 3.66,
+        "popping_offset_m": 1.2200000000000006,
+        "return_creases": [
+          {
+            "side": "negative_X",
+            "inside_edge_x_m": -1.32,
+            "paint_x_range_m": [
+              -1.35,
+              -1.32
+            ],
+            "paint_z_range_m": [
+              -11.2784,
+              -8.8384
+            ],
+            "length_m": 2.4399999999999995
+          },
+          {
+            "side": "positive_X",
+            "inside_edge_x_m": 1.32,
+            "paint_x_range_m": [
+              1.32,
+              1.35
+            ],
+            "paint_z_range_m": [
+              -11.2784,
+              -8.8384
+            ],
+            "length_m": 2.4399999999999995
+          }
+        ]
+      }
+    },
+    "all_mesh_positions_at_y_zero": true,
+    "no_overlapping_paint_and_soil_cells": true,
+    "bilaterally_symmetric_creases": true,
+    "threejs_version": "0.187.0",
+    "threejs_headless_render_views": 6,
+    "reference_render_draw_calls": 2,
+    "unity_editor_tested": false,
+    "mobile_device_tested": false,
+    "unity_physics_tested": false,
+    "limitations": "GLB and reference renderer checks are not Unity import, gameplay, ball physics or mobile-device testing."
+  },
+  "references": [
+    {
+      "title": "MCC Law 6 \u2013 The Pitch",
+      "url": "https://lawsofcricket.lords.org/laws-of-cricket/setting-up-the-game/the-pitch"
+    },
+    {
+      "title": "MCC Law 7 \u2013 The Creases",
+      "url": "https://lawsofcricket.lords.org/laws-of-cricket/setting-up-the-game/the-creases"
+    }
+  ],
+  "file": {
+    "name": "Cricket_Pitch.glb",
+    "size_bytes": 2547456,
+    "sha256": "1fbdfdc753e96f961e57228ece7a399057bddfbcc640142d0592e2aaad8d4bbc"
+  }
+}

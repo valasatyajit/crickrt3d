@@ -1,0 +1,362 @@
+{
+  "asset_name": "Cricket Ball White",
+  "art_direction": "Original ivory-white leather cricket ball with six subtle grey stitched rows, fine grain and panel joins; no logos or lettering.",
+  "format": "glTF 2.0 binary (.glb), embedded images and binary geometry; no required extensions",
+  "units": "metres; intended Unity scale is 1 unit = 1 metre",
+  "nominal_dimensions_m": {
+    "diameter": 0.072,
+    "radius": 0.036,
+    "geometry_bounds_x_y_z": [
+      0.072,
+      0.072,
+      0.072
+    ]
+  },
+  "dimension_note": "Nominal outer diameter is 0.072 m on all three axes. Decoded float32 AABB extents are approximately 0.0719999969 m. The measured maximum vertex radius and AABB extrema may differ from nominal by a few nanometres due to float32 rounding. Other vertices sit slightly inward to provide seam relief, and triangle faces approximate a sphere.",
+  "orientation": {
+    "world_up": "+Y",
+    "seam_center_plane": "local XY (Z=0)",
+    "seam_plane_normal": "+Z",
+    "texture_equator_v": 0.5,
+    "gltf_handedness": "right-handed",
+    "unity_note": "Unity glTFast 4+ reflects X to convert handedness, preserving the XY seam plane and its Z axis; other importers may use different conversion conventions."
+  },
+  "pivot": {
+    "position_local_m": [
+      0,
+      0,
+      0
+    ],
+    "description": "Geometric centre of the ball; identical for every LOD. All glTF nodes have identity local transforms."
+  },
+  "seam": {
+    "stitch_rows": 6,
+    "layout": "Three rows on each side of the central XY-plane seam; stitch details are primarily in base-color and tangent-space normal textures.",
+    "nominal_row_center_z_m": [
+      -0.003859083317109175,
+      -0.0023105043499641585,
+      -0.0007665102323071272,
+      0.0007689278023900657,
+      0.002308825895065879,
+      0.0038564242770507667
+    ],
+    "raised_geometry": "The equatorial vertex ring is nominally radius 0.036 m; sampled adjacent leather vertices lie approximately 0.15–0.18 mm below it, depending on LOD. Fine thread relief is in the normal map.",
+    "lod_alignment": "All LODs use the same seam plane, UV convention and embedded texture images."
+  },
+  "geometry": {
+    "mesh_name": "Cricket_Ball_White_Surface",
+    "primitive": "indexed triangles",
+    "uv_channels": [
+      "TEXCOORD_0"
+    ],
+    "vertex_attributes": [
+      "POSITION",
+      "NORMAL",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "material_slots": 1,
+    "colliders": false,
+    "rigidbodies": false,
+    "animations": false,
+    "skins": false,
+    "cameras": false,
+    "lights": false,
+    "baked_lighting": false
+  },
+  "material": {
+    "name": "Ivory_White_Leather_Gray_Stitches",
+    "workflow": "glTF metallic-roughness",
+    "base_color_texture": "Ivory_Leather_BaseColor",
+    "normal_texture": "Ivory_Leather_Normal",
+    "metallic_roughness_texture": "Ivory_Leather_MetallicRoughness",
+    "metallic_factor": 0.0,
+    "roughness_factor": 1.0,
+    "median_sampled_roughness": 0.5803921568627451,
+    "roughness_range": [
+      0.5176470588235295,
+      0.7568627450980392
+    ],
+    "emissive_factor": [
+      0,
+      0,
+      0
+    ],
+    "base_color_median_rgb_8bit": [
+      214.0,
+      211.0,
+      200.0
+    ],
+    "base_color_max_rgb_8bit": [
+      221,
+      217,
+      206
+    ],
+    "pure_white_texel_count": 0,
+    "double_sided": false
+  },
+  "embedded_textures": [
+    {
+      "name": "Ivory_Leather_BaseColor",
+      "usage": "base color",
+      "transfer": "sRGB",
+      "format": "PNG embedded in each GLB",
+      "resolution_px": [
+        512,
+        512
+      ],
+      "encoded_bytes": 98252,
+      "sha256": "ce327ceb55b0df827ef148d1aa8f549a57b62b270e8a5fba036bad977e9cc1d8"
+    },
+    {
+      "name": "Ivory_Leather_Normal",
+      "usage": "tangent-space normal",
+      "transfer": "linear",
+      "format": "PNG embedded in each GLB",
+      "resolution_px": [
+        512,
+        512
+      ],
+      "encoded_bytes": 124181,
+      "sha256": "31113b053320f96a3f22054d2493b0b057827f5370c8fa37c3ccd95af7eb2b47"
+    },
+    {
+      "name": "Ivory_Leather_MetallicRoughness",
+      "usage": "packed metallic-roughness: G roughness, B metalness",
+      "transfer": "linear",
+      "format": "PNG embedded in each GLB",
+      "resolution_px": [
+        512,
+        512
+      ],
+      "encoded_bytes": 72213,
+      "sha256": "a577967bb83066b19aadd5451fd21bd7b82850436bd4c86e5b4124eee5119e1f"
+    }
+  ],
+  "texture_memory_note": "Each GLB embeds identical images. One uncompressed RGBA8 set is approximately 3 MiB without mipmaps or 4 MiB with a complete mip chain. Actual Unity memory depends on platform/import settings. Share the material and textures among LOD instances to avoid unnecessary duplicate resident copies.",
+  "lods": [
+    {
+      "level": 0,
+      "file": "Cricket_Ball_White.glb",
+      "triangles": 1680,
+      "triangle_budget": 1800,
+      "vertices": 941,
+      "mesh_count": 1,
+      "material_count": 1,
+      "file_size_bytes": 352248,
+      "sha256": "998eda819fda3b7523b8e7fc67c69303279e1a8a326aaf8ada0a97344487bae3",
+      "bounds_m": {
+        "min_xyz": [
+          -0.035999998450279236,
+          -0.035999998450279236,
+          -0.035999998450279236
+        ],
+        "max_xyz": [
+          0.035999998450279236,
+          0.035999998450279236,
+          0.035999998450279236
+        ],
+        "size_xyz": [
+          0.07199999690055847,
+          0.07199999690055847,
+          0.07199999690055847
+        ],
+        "center_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "vertex_radius_m": {
+        "minimum": 0.03582427168264782,
+        "maximum": 0.03600000172432866,
+        "mean_equator": 0.036000000071789676,
+        "equator_minus_minimum_sampled_body": 0.00017572838914185762
+      },
+      "checks": {
+        "khronos_errors": 0,
+        "khronos_warnings": 0,
+        "khronos_infos": 0,
+        "khronos_hints": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "opposite_normals": 0,
+        "max_abs_normal_tangent_dot": 3.4567992912570844e-08,
+        "boundary_edges_after_position_weld": 0,
+        "nonmanifold_edges_after_position_weld": 0,
+        "inconsistent_winding_edges_after_position_weld": 0,
+        "weld_grid_m": 1e-07,
+        "volume_centroid_m": [
+          -7.15029109574433e-19,
+          7.86264480398436e-20,
+          -4.877773726992484e-19
+        ],
+        "identity_node_transforms": true,
+        "texture_equator_v": 0.5,
+        "texture_equator_local_plane": "z=0",
+        "independently_detected_stitch_rows": 6,
+        "reference_render_views": [
+          "angled",
+          "seam",
+          "seam_back",
+          "pole"
+        ],
+        "reference_render_draw_calls": 1,
+        "geometry_identical_to_prior_red_ball": true
+      }
+    },
+    {
+      "level": 1,
+      "file": "Cricket_Ball_White_LOD1.glb",
+      "triangles": 728,
+      "triangle_budget": 800,
+      "vertices": 433,
+      "mesh_count": 1,
+      "material_count": 1,
+      "file_size_bytes": 322148,
+      "sha256": "4921724d7e6301b720591f195943fc69b95d1d9c0f7e002aebfa71ee5cd1040e",
+      "bounds_m": {
+        "min_xyz": [
+          -0.035999998450279236,
+          -0.035999998450279236,
+          -0.035999998450279236
+        ],
+        "max_xyz": [
+          0.035999998450279236,
+          0.035999998450279236,
+          0.035999998450279236
+        ],
+        "size_xyz": [
+          0.07199999690055847,
+          0.07199999690055847,
+          0.07199999690055847
+        ],
+        "center_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "vertex_radius_m": {
+        "minimum": 0.03582427168264782,
+        "maximum": 0.036000001249419794,
+        "mean_equator": 0.03600000010289321,
+        "equator_minus_minimum_sampled_body": 0.00017572842024539403
+      },
+      "checks": {
+        "khronos_errors": 0,
+        "khronos_warnings": 0,
+        "khronos_infos": 0,
+        "khronos_hints": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "opposite_normals": 0,
+        "max_abs_normal_tangent_dot": 2.6222497950811885e-08,
+        "boundary_edges_after_position_weld": 0,
+        "nonmanifold_edges_after_position_weld": 0,
+        "inconsistent_winding_edges_after_position_weld": 0,
+        "weld_grid_m": 1e-07,
+        "volume_centroid_m": [
+          -9.635399075836329e-19,
+          -2.274114407732346e-19,
+          6.642089158853161e-19
+        ],
+        "identity_node_transforms": true,
+        "texture_equator_v": 0.5,
+        "texture_equator_local_plane": "z=0",
+        "independently_detected_stitch_rows": 6,
+        "reference_render_views": [
+          "angled",
+          "seam"
+        ],
+        "reference_render_draw_calls": 1,
+        "geometry_identical_to_prior_red_ball": true
+      }
+    },
+    {
+      "level": 2,
+      "file": "Cricket_Ball_White_LOD2.glb",
+      "triangles": 224,
+      "triangle_budget": 240,
+      "vertices": 151,
+      "mesh_count": 1,
+      "material_count": 1,
+      "file_size_bytes": 305584,
+      "sha256": "1603637348901cf0a9e3338d1be64eae329f5fe13b83f51a0fc3ea32dfbf43d8",
+      "bounds_m": {
+        "min_xyz": [
+          -0.035999998450279236,
+          -0.035999998450279236,
+          -0.035999998450279236
+        ],
+        "max_xyz": [
+          0.035999998450279236,
+          0.035999998450279236,
+          0.035999998450279236
+        ],
+        "size_xyz": [
+          0.07199999690055847,
+          0.07199999690055847,
+          0.07199999690055847
+        ],
+        "center_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "vertex_radius_m": {
+        "minimum": 0.03584635950755035,
+        "maximum": 0.03600000036077448,
+        "mean_equator": 0.035999999559091146,
+        "equator_minus_minimum_sampled_body": 0.00015364005154079596
+      },
+      "checks": {
+        "khronos_errors": 0,
+        "khronos_warnings": 0,
+        "khronos_infos": 0,
+        "khronos_hints": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "opposite_normals": 0,
+        "max_abs_normal_tangent_dot": 1.787471326508694e-08,
+        "boundary_edges_after_position_weld": 0,
+        "nonmanifold_edges_after_position_weld": 0,
+        "inconsistent_winding_edges_after_position_weld": 0,
+        "weld_grid_m": 1e-07,
+        "volume_centroid_m": [
+          -1.2882619096497624e-18,
+          -1.1367016849850844e-20,
+          -5.456168087928405e-19
+        ],
+        "identity_node_transforms": true,
+        "texture_equator_v": 0.5,
+        "texture_equator_local_plane": "z=0",
+        "independently_detected_stitch_rows": 6,
+        "reference_render_views": [
+          "angled",
+          "seam"
+        ],
+        "reference_render_draw_calls": 1,
+        "geometry_identical_to_prior_red_ball": true
+      }
+    }
+  ],
+  "validation": {
+    "khronos_gltf_validator": {
+      "version": "2.0.0-dev.3.10",
+      "result": "Each GLB: zero errors, warnings, infos and hints."
+    },
+    "independent_geometry": "Decoded buffer indices, vertex positions, UVs, normals, tangents, bounds, seam mapping, texture rows and topology were checked. Topology counts use a 1e-7 m positional weld to account for UV seams and pole duplication.",
+    "reference_visual_render": "Three.js 0.187.0 and headless Chromium software WebGL; all LODs inspected at angled and seam-facing views; LOD0 also inspected from opposite seam and pole directions. All three texture images decoded.",
+    "unity_editor_tested": false,
+    "target_mobile_device_tested": false,
+    "limitations": "Unity import, render-pipeline shader appearance, actual LOD transitions, and on-device performance still need to be verified in the target project."
+  },
+  "unity_setup": {
+    "importer": "Unity glTFast (com.unity.cloud.gltfast)",
+    "lod_group": "Add an LODGroup to a common root. Place each imported GLB at identity local transform and assign its one renderer to the corresponding LOD. Choose transition/culling thresholds in Unity; no LODGroup is embedded.",
+    "physics": "No physics is included. If desired, configure the game-owned SphereCollider at center (0,0,0), radius 0.036 m, and add Rigidbody and gameplay behavior separately; keep the parent scale uniform.",
+    "material": "The three models have identical embedded textures. Refer to one shared material/texture set where appropriate to reduce mobile memory."
+  }
+}

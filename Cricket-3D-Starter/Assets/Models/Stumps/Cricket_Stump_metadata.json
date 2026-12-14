@@ -1,0 +1,210 @@
+{
+  "asset": "Cricket Stump (single, individual), light polished wood, domed top with bail groove",
+  "format": "glTF 2.0 binary (.glb), embedded textures",
+  "units": "meters (1 unit = 1 m)",
+  "target": {
+    "visible_height": 0.7112,
+    "diameter": 0.036
+  },
+  "pivot": {
+    "location": "centre of the bottom face of the visible stump (0,0,0)",
+    "note": "origin sits at the playing surface; stump rises along +Y. Node transform is identity (rotation/scale applied)."
+  },
+  "orientation": {
+    "up_axis": "+Y",
+    "groove_axis": "local X (the bail lies along X; line the three stumps up along X, with the 0.1143 m centre spacing set up in the game)",
+    "groove_walls": "planes z = +0.00375 and z = -0.00375"
+  },
+  "top_groove": {
+    "width_m": 0.0075,
+    "depth_m": 0.0125,
+    "depth_reference": "measured down from the dome crest at the groove wall (y = 0.7112)",
+    "floor_y_m": 0.6987,
+    "floor_extent_x_m": [
+      -0.018,
+      0.018
+    ],
+    "walls_z_m": [
+      -0.00375,
+      0.00375
+    ],
+    "cross_section": "rectangular slot with flat floor, running through the full diameter along X",
+    "dome": {
+      "shape": "elliptical dome, vertical tangent at the shaft",
+      "dome_start_y_m": 0.70093,
+      "rise_m": 0.0105,
+      "highest_point_y_m": 0.7112,
+      "note": "Laws of Cricket (Law 8.2) only require a dome-shaped top except for the bail grooves; groove width/depth are not specified there, so they were chosen to suit standard bails."
+    }
+  },
+  "bottom_edge_rounding_m": 0.002,
+  "construction": "one closed, watertight mesh per stump; built from separate parts (bottom cap, shaft, dome, groove walls, groove floor) and merged into one primitive; no combined three-stump mesh",
+  "unity_integration": {
+    "instancing": "instantiate the prefab three times; each has its own mesh renderer, Rigidbody and Collider",
+    "suggested_collider": {
+      "type": "CapsuleCollider",
+      "direction": "Y",
+      "radius": 0.018,
+      "height": 0.7112,
+      "center": [
+        0,
+        0.3556,
+        0
+      ]
+    },
+    "alternative_collider": "BoxCollider size (0.036,0.7112,0.036) center (0,0.3556,0), or a slightly shorter CapsuleCollider if the bail seat must stay unobstructed",
+    "center_of_mass_hint_m": [
+      0,
+      0.3556,
+      0
+    ],
+    "baked_physics_collision_or_animation": false
+  },
+  "materials": {
+    "count": 1,
+    "slots": [
+      "Cricket_Stump_Wood"
+    ],
+    "workflow": "metallic-roughness (metallic = 0, roughness about 0.34); ORM packed R=AO G=roughness B=metallic; tangent-space normal map",
+    "uv": "cylindrical around the shaft (u tiles seamlessly, 36 grain bands), planar for groove walls/floor and bottom cap",
+    "logos_or_branding": false
+  },
+  "lods": {
+    "LOD0": {
+      "file": "Cricket_Stump.glb",
+      "file_size_bytes": 212056,
+      "triangles": 530,
+      "triangle_budget": 600,
+      "vertices": 339,
+      "meshes": 1,
+      "primitives": 1,
+      "material_slots": 1,
+      "node_name": "Cricket_Stump",
+      "measured": {
+        "height_m": 0.7112,
+        "diameter_m": 0.036,
+        "bbox_min": [
+          -0.018,
+          0.0,
+          -0.018
+        ],
+        "bbox_max": [
+          0.018,
+          0.7112,
+          0.018
+        ],
+        "pivot_y_of_lowest_vertex": 0.0,
+        "bottom_face_centre_xz": [
+          0.0,
+          0.0
+        ],
+        "bottom_face_has_vertex_at_origin": true,
+        "groove_floor_y_m": 0.6987,
+        "groove_width_m": 0.0075,
+        "groove_depth_m": 0.0125,
+        "groove_floor_length_x_m": 0.036,
+        "groove_wall_z_m": [
+          -0.00375,
+          0.00375
+        ]
+      },
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_cm3": 713.4,
+      "texture_resolutions_px": {
+        "baseColor": [
+          512,
+          512
+        ],
+        "metallicRoughness_occlusion": [
+          512,
+          512
+        ],
+        "normal": [
+          512,
+          512
+        ]
+      },
+      "uv_range": [
+        0.0,
+        1.0
+      ],
+      "faces_wound_against_normals": 0,
+      "normals_unit_length": true,
+      "has_tangents": true,
+      "gltf_validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
+      }
+    },
+    "LOD1": {
+      "file": "Cricket_Stump_LOD1.glb",
+      "file_size_bytes": 75844,
+      "triangles": 182,
+      "triangle_budget": 200,
+      "vertices": 136,
+      "meshes": 1,
+      "primitives": 1,
+      "material_slots": 1,
+      "node_name": "Cricket_Stump_LOD1",
+      "measured": {
+        "height_m": 0.7112,
+        "diameter_m": 0.036,
+        "bbox_min": [
+          -0.018,
+          0.0,
+          -0.018
+        ],
+        "bbox_max": [
+          0.018,
+          0.7112,
+          0.018
+        ],
+        "pivot_y_of_lowest_vertex": 0.0,
+        "bottom_face_centre_xz": [
+          0.0,
+          0.0
+        ],
+        "bottom_face_has_vertex_at_origin": true,
+        "groove_floor_y_m": 0.6987,
+        "groove_width_m": 0.0075,
+        "groove_depth_m": 0.0125,
+        "groove_floor_length_x_m": 0.036,
+        "groove_wall_z_m": [
+          -0.00375,
+          0.00375
+        ]
+      },
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_cm3": 695.42,
+      "texture_resolutions_px": {
+        "baseColor": [
+          256,
+          256
+        ],
+        "metallicRoughness_occlusion": [
+          256,
+          256
+        ],
+        "normal": [
+          256,
+          256
+        ]
+      },
+      "uv_range": [
+        0.0,
+        1.0
+      ],
+      "faces_wound_against_normals": 0,
+      "normals_unit_length": true,
+      "has_tangents": true,
+      "gltf_validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "asset": "Cricket bail \u2014 single independent wooden bail",
+  "units": "metres",
+  "coordinate_system": "glTF right-handed; +Y up; longitudinal axis local X; longer spigot on -X, shorter spigot on +X. Importers may reflect an axis.",
+  "requested_nominal_lengths_m": {
+    "total_approx": 0.1095,
+    "barrel_approx": 0.054,
+    "long_spigot_approx": 0.035,
+    "short_spigot_approx": 0.0206
+  },
+  "model_nominal_dimensions_m": {
+    "total_length": 0.1095,
+    "barrel_length_shoulder_to_shoulder": 0.054,
+    "long_spigot_length_tip_to_shoulder": 0.035,
+    "short_spigot_length_tip_to_shoulder": 0.0205,
+    "barrel_diameter_max": 0.018,
+    "spigot_diameter_nominal": 0.011,
+    "length_rounding_note": "The supplied approximate segments sum to 0.1096 m, 0.0001 m longer than the supplied approximate total. To achieve a 0.1095 m total with 0.054 m barrel and 0.035 m long spigot, the short spigot is 0.0205 m (0.1 mm shorter than the requested 0.0206 m).",
+    "diameter_note": "The request did not specify barrel or spigot diameter. The 18 mm / 11 mm diameters are asset design choices; the spigots fit the supplied 12 mm stump groove opening."
+  },
+  "features_local_m": {
+    "long_tip_x": -0.05475,
+    "long_shoulder_x": -0.01975,
+    "barrel_midpoint_x": 0.00725,
+    "short_shoulder_x": 0.03425,
+    "short_tip_x": 0.05475,
+    "shared_centreline_y_z": [
+      0,
+      0
+    ],
+    "LOD0_edge_bevel_approx": 0.0006,
+    "LOD1_edges": "simplified, with no small axial bevel rings"
+  },
+  "pivot": {
+    "origin_m": [
+      0,
+      0,
+      0
+    ],
+    "definition": "geometric midpoint of the total-length bounding box (bounds centred on the origin in X, Y and Z)",
+    "uniform_density_solid_centroid_LOD0_m": [
+      0.0032804226606698563,
+      -1.7442385575213435e-19,
+      2.2841219205636644e-20
+    ],
+    "uniform_density_solid_centroid_LOD1_m": [
+      0.003282509748759566,
+      -6.54824993109337e-20,
+      -1.3772677844201816e-19
+    ],
+    "note": "The longer and shorter spigots are unequal. The uniform-density volume centroid is approximately 3.28 mm toward the shorter (+X) end, not at the bounding-box midpoint. A Unity Rigidbody centre of mass depends on the game-authored collider setup."
+  },
+  "lods": [
+    {
+      "name": "LOD0",
+      "filename": "Cricket_Bail.glb",
+      "triangle_budget": 400,
+      "triangles": 400,
+      "vertices": 338,
+      "file_size_bytes": 65252,
+      "sha256": "672e997568b43814b46ca27c997e1f342cb858251bd61d8213696313cf1fbd0e",
+      "bounds_min_m": [
+        -0.054749999195337296,
+        -0.008999999612569809,
+        -0.008999999612569809
+      ],
+      "bounds_max_m": [
+        0.054749999195337296,
+        0.008999999612569809,
+        0.008999999612569809
+      ],
+      "bounds_size_m": [
+        0.10949999839067459,
+        0.017999999225139618,
+        0.017999999225139618
+      ]
+    },
+    {
+      "name": "LOD1",
+      "filename": "Cricket_Bail_LOD1.glb",
+      "triangle_budget": 150,
+      "triangles": 144,
+      "vertices": 158,
+      "file_size_bytes": 55072,
+      "sha256": "b8fe3f26e10123e3a3125167d82124072b3da12aa5fb9489ea2939710ffd963a",
+      "bounds_min_m": [
+        -0.054749999195337296,
+        -0.008999999612569809,
+        -0.008999999612569809
+      ],
+      "bounds_max_m": [
+        0.054749999195337296,
+        0.008999999612569809,
+        0.008999999612569809
+      ],
+      "bounds_size_m": [
+        0.10949999839067459,
+        0.017999999225139618,
+        0.017999999225139618
+      ]
+    }
+  ],
+  "material": {
+    "name": "Bail_Natural_Polished_Wood",
+    "model": "glTF 2.0 PBR metallic-roughness",
+    "metallic_factor": 0,
+    "roughness_factor": 1,
+    "median_roughness_texture_green_channel": 0.4666666666666667,
+    "emissive": false,
+    "branding": false,
+    "textures": [
+      {
+        "name": "Bail_Wood_BaseColor",
+        "width_px": 256,
+        "height_px": 256,
+        "encoded_bytes": 22481,
+        "sha256": "d7b303898ca36699370d068587dd7202fec451b1756a5af1f9153b51983f24a9"
+      },
+      {
+        "name": "Bail_Wood_Normal",
+        "width_px": 256,
+        "height_px": 256,
+        "encoded_bytes": 10145,
+        "sha256": "7a93ab2f4d0e742d53567c24e1c4af49b76858d45916131183698539aaca1bba"
+      },
+      {
+        "name": "Bail_Wood_MetallicRoughness",
+        "width_px": 256,
+        "height_px": 256,
+        "encoded_bytes": 11652,
+        "sha256": "c58fd9ef832d480997d9c8e0b69e0b182f3dbb99c5aefd51401bac4151a473d4"
+      }
+    ],
+    "texture_colour_space": {
+      "baseColor": "sRGB",
+      "normal": "linear tangent-space",
+      "metallicRoughness": "linear; green=roughness, blue=metallic (zero)"
+    },
+    "packaging": "Each GLB embeds its own three 256x256 PNGs. The two LODs use identical image content; separate Unity imports may duplicate resources. Texture colour/grain derived from the previously delivered procedural stump texture, downsampled."
+  },
+  "scene_content": {
+    "bails_per_glb": 1,
+    "mesh_primitives_per_glb": 1,
+    "materials_per_glb": 1,
+    "stumps_included": false,
+    "animations": false,
+    "skins": false,
+    "colliders": false,
+    "rigidbodies": false,
+    "physics": false
+  },
+  "stump_fit_example": {
+    "reference_stumps": "Previously delivered Cricket_Stump_Project; stumps are not included in this bail package. All coordinates below are source glTF coordinates before any importer axis reflection.",
+    "reference_files": [
+      {
+        "name": "Cricket_Stump.glb",
+        "sha256": "e80179192435e4c1baa3e287936118e1fe70120b86adf66dc41810e039275e5a"
+      },
+      {
+        "name": "Cricket_Stump_LOD1.glb",
+        "sha256": "e92012f487cbeb5f921bf902032c777973001f231783f9eb18c4ef29cea3244f"
+      }
+    ],
+    "stump_groove": "12 mm opening, 4 mm deep, local X; stump bottom at y=0",
+    "stump_centres_x_m": [
+      -0.0963,
+      0,
+      0.0963
+    ],
+    "stump_centres_y_z_m": [
+      0,
+      0
+    ],
+    "adjacent_spacing_m": 0.0963,
+    "wicket_outer_width_m": 0.2286,
+    "left_bail_pivot_xyz_m": [
+      -0.05525,
+      0.71283,
+      0
+    ],
+    "left_bail_yaw_degrees": 0,
+    "right_bail_pivot_xyz_m": [
+      0.05525,
+      0.71283,
+      0
+    ],
+    "right_bail_yaw_degrees": 180,
+    "short_tip_to_tip_gap_m": 0.001,
+    "clearance_check": "Actual decoded stump upper triangles against a conservative full-radius, polygonal spigot section; every bail/stump LOD pairing checked at the two contacts. Tip bevel can only remove material in this proxy. Barrel shoulders are outside the stump footprints.",
+    "computed_minimum_conservative_axis_y_with_10um_margin_m": 0.7128255996037126,
+    "example_centre_axis_y_m": 0.71283,
+    "worst_case_intersection_at_unlifted_floor_tangent_m": 0.0001155996037126572,
+    "note": "Fit is a static visual/geometry check, not a Unity physics or collision test. Recheck placement after importer coordinate conversion, rotations, collider approximation and project scaling."
+  },
+  "unity_integration": {
+    "details": "See README_Unity.md. Give each bail instance its own Rigidbody and appropriate game-owned colliders; do not parent or merge it into stumps.",
+    "physics_caveat": "A single convex hull around the entire bail fills the re-entrant shoulders; a convex stump collider fills the groove. If contact accuracy matters, use a tested compound collider or game-specific contact model."
+  },
+  "qa": {
+    "khronos_gltf_validator": {
+      "version": "2.0.0-dev.3.10",
+      "glbs": [
+        {
+          "file": "Cricket_Bail.glb",
+          "errors": 0,
+          "warnings": 0,
+          "infos": 0,
+          "hints": 0
+        },
+        {
+          "file": "Cricket_Bail_LOD1.glb",
+          "errors": 0,
+          "warnings": 0,
+          "infos": 0,
+          "hints": 0
+        }
+      ]
+    },
+    "independent_glb_decode": "checked scale, all segment lengths, bounding-box midpoint, coaxial features, pivot/identity transforms, counts, welded closed topology, winding, normals/tangents/UV alignment, texture limits and no animation/physics metadata",
+    "threejs_version": "0.187.0",
+    "threejs_headless_render_views": 9,
+    "bail_only_draw_calls_per_lod": 1,
+    "visual_fit_review": "one bail on two previously delivered stumps and two separate mirrored bails across three previously delivered stumps",
+    "unity_editor_tested": false,
+    "mobile_device_tested": false,
+    "unity_physics_tested": false,
+    "user_visual_approval_obtained": false,
+    "disclaimer": "Reference renders and geometry calculations do not replace Unity import, collider, gameplay or on-device performance testing."
+  }
+}

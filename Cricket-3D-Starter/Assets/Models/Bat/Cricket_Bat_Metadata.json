@@ -1,0 +1,335 @@
+{
+  "asset": "Cricket Bat",
+  "art_direction": "Original, unbranded semi-realistic cricket bat with light willow blade and dark rubber grip",
+  "format": "glTF 2.0 binary (.glb); each file is self-contained",
+  "units": "metres (1 glTF unit = 1 metre; intended 1 Unity unit = 1 metre)",
+  "axes": {
+    "up": "+Y",
+    "handle_direction": "+Y",
+    "striking_face_outward": "+Z",
+    "rear_spine": "-Z",
+    "handedness_in_file": "right-handed glTF",
+    "unity_import_note": "Unity glTFast 4+ converts handedness by reflecting X, retaining +Y and +Z; other importers may differ."
+  },
+  "pivot": {
+    "location_local_xyz_m": [
+      0,
+      0,
+      0
+    ],
+    "description": "Midpoint of the grip along its length; all three LOD roots are aligned.",
+    "grip_extent_local_y_m": [
+      -0.125,
+      0.125
+    ]
+  },
+  "measured_dimensions_m": {
+    "overall_y_length": 0.85,
+    "maximum_blade_width_x": 0.108,
+    "maximum_blade_depth_z": 0.067,
+    "nominal_edge_band_thickness": 0.04
+  },
+  "dimension_measurement_notes": "Dimensions are from decoded vertex positions. Maximum depth is the overall Z extent at the blade. Edge thickness is the Z separation of the mirrored front and rear vertices on the first edge band at Y=-0.5 m. The outermost X point rounds into the bevel, so its local front-to-back separation is zero. The edge band is sampled at a different X in each LOD.",
+  "geometry": {
+    "mesh_names": [
+      "Bat_Blade_and_Wooden_Splice",
+      "Bat_Rubber_Grip"
+    ],
+    "uv_channels": [
+      "TEXCOORD_0"
+    ],
+    "vertex_attributes": [
+      "POSITION",
+      "NORMAL",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "mesh_primitive": "indexed triangles",
+    "joint": "The two material meshes meet along a coincident, uncapped ring; there are no hidden end faces at that joint.",
+    "transform": "All nodes have identity local translation, rotation, and scale.",
+    "animation": false,
+    "skins": false,
+    "physics_or_colliders": false
+  },
+  "materials": [
+    {
+      "name": "English_Willow_Original",
+      "workflow": "glTF metallic-roughness",
+      "base_color_texture": "Willow_BaseColor",
+      "normal_texture": "Willow_Normal",
+      "metallic_factor": 0.0,
+      "roughness_factor": 0.58,
+      "double_sided": false
+    },
+    {
+      "name": "Dark_Rubber_Grip_Original",
+      "workflow": "glTF metallic-roughness",
+      "base_color_texture": "Rubber_BaseColor",
+      "normal_texture": "Rubber_Normal",
+      "metallic_factor": 0.0,
+      "roughness_factor": 0.78,
+      "double_sided": false
+    }
+  ],
+  "embedded_textures": [
+    {
+      "name": "Willow_BaseColor",
+      "usage": "base color",
+      "color_encoding": "sRGB",
+      "resolution_px": [
+        1024,
+        1024
+      ],
+      "format": "PNG, embedded in each GLB",
+      "encoded_bytes_each": 152891,
+      "sha256_each": "e30c09e15e56403f2172f7f53d8f736be103d128a5a12d5d026ef0413a6f9712"
+    },
+    {
+      "name": "Willow_Normal",
+      "usage": "tangent-space normal",
+      "color_encoding": "linear",
+      "resolution_px": [
+        1024,
+        1024
+      ],
+      "format": "PNG, embedded in each GLB",
+      "encoded_bytes_each": 93381,
+      "sha256_each": "ffb036598a051bf0b46e9ec907ebe54e12016a6d5d7c521ccb584015db977622"
+    },
+    {
+      "name": "Rubber_BaseColor",
+      "usage": "base color",
+      "color_encoding": "sRGB",
+      "resolution_px": [
+        512,
+        512
+      ],
+      "format": "PNG, embedded in each GLB",
+      "encoded_bytes_each": 87308,
+      "sha256_each": "a1127b8f071ff69a0ac933b120f3396d9b9a8ebf65d6a2d48a85e3b809eb22d4"
+    },
+    {
+      "name": "Rubber_Normal",
+      "usage": "tangent-space normal",
+      "color_encoding": "linear",
+      "resolution_px": [
+        512,
+        512
+      ],
+      "format": "PNG, embedded in each GLB",
+      "encoded_bytes_each": 305543,
+      "sha256_each": "39a56e075686ced3ff476ef0adae51b62cf4fbbc3b6d30b4de29d2427d2e2b68"
+    }
+  ],
+  "texture_memory_note": "Each GLB contains identical copies of all four textures. A single uncompressed RGBA8 set is approximately 10 MiB without mipmaps or 13.33 MiB with a full mip chain. Actual Unity memory depends on platform texture format/import settings; share material/texture references among LODs after import to avoid duplicate resident copies.",
+  "lods": [
+    {
+      "level": 0,
+      "file": "Cricket_Bat.glb",
+      "triangle_count": 2304,
+      "triangle_budget": 2500,
+      "vertex_count": 1287,
+      "mesh_count": 2,
+      "distinct_material_count": 2,
+      "size_bytes": 718276,
+      "sha256": "3f8040f3ab8ceee56f7553301ca19817267485bdb1204e28f879a522af07f01c",
+      "bounds_m": {
+        "min_xyz": [
+          -0.054,
+          -0.725,
+          -0.0485
+        ],
+        "max_xyz": [
+          0.054,
+          0.125,
+          0.0185
+        ],
+        "size_xyz": [
+          0.108,
+          0.85,
+          0.067
+        ]
+      },
+      "measured_edge_band": {
+        "y_m": -0.5,
+        "x_m": 0.0529624,
+        "front_to_back_m": 0.04
+      },
+      "meshes": [
+        {
+          "name": "Bat_Blade_and_Wooden_Splice",
+          "material": "English_Willow_Original",
+          "triangles": 1760,
+          "vertices": 957
+        },
+        {
+          "name": "Bat_Rubber_Grip",
+          "material": "Dark_Rubber_Grip_Original",
+          "triangles": 544,
+          "vertices": 330
+        }
+      ],
+      "checks": {
+        "khronos_errors": 0,
+        "khronos_warnings": 0,
+        "zero_area_triangles": 0,
+        "zero_area_uv_triangles": 0,
+        "opposite_facing_vertex_normals": 0,
+        "boundary_edges_after_position_weld": 0,
+        "nonmanifold_edges_after_position_weld": 0,
+        "inconsistent_winding_edges_after_position_weld": 0,
+        "signed_enclosed_volume_m3_after_weld": 0.0026985377566896237,
+        "identity_node_transforms": true,
+        "reference_render_views": [
+          "front",
+          "side",
+          "rear",
+          "angled"
+        ],
+        "reference_render_draw_calls": 2
+      }
+    },
+    {
+      "level": 1,
+      "file": "Cricket_Bat_LOD1.glb",
+      "triangle_count": 1200,
+      "triangle_budget": 1200,
+      "vertex_count": 700,
+      "mesh_count": 2,
+      "distinct_material_count": 2,
+      "size_bytes": 683468,
+      "sha256": "9262c85c9b5b5fb3e42ab77e0040ef0a8294cd5fdc2c885b926a194d52b26fd3",
+      "bounds_m": {
+        "min_xyz": [
+          -0.054,
+          -0.725,
+          -0.0485
+        ],
+        "max_xyz": [
+          0.054,
+          0.125,
+          0.0185
+        ],
+        "size_xyz": [
+          0.108,
+          0.85,
+          0.067
+        ]
+      },
+      "measured_edge_band": {
+        "y_m": -0.5,
+        "x_m": 0.05216,
+        "front_to_back_m": 0.04
+      },
+      "meshes": [
+        {
+          "name": "Bat_Blade_and_Wooden_Splice",
+          "material": "English_Willow_Original",
+          "triangles": 888,
+          "vertices": 500
+        },
+        {
+          "name": "Bat_Rubber_Grip",
+          "material": "Dark_Rubber_Grip_Original",
+          "triangles": 312,
+          "vertices": 200
+        }
+      ],
+      "checks": {
+        "khronos_errors": 0,
+        "khronos_warnings": 0,
+        "zero_area_triangles": 0,
+        "zero_area_uv_triangles": 0,
+        "opposite_facing_vertex_normals": 0,
+        "boundary_edges_after_position_weld": 0,
+        "nonmanifold_edges_after_position_weld": 0,
+        "inconsistent_winding_edges_after_position_weld": 0,
+        "signed_enclosed_volume_m3_after_weld": 0.0026740715926353666,
+        "identity_node_transforms": true,
+        "reference_render_views": [
+          "angled"
+        ],
+        "reference_render_draw_calls": 2
+      }
+    },
+    {
+      "level": 2,
+      "file": "Cricket_Bat_LOD2.glb",
+      "triangle_count": 384,
+      "triangle_budget": 400,
+      "vertex_count": 247,
+      "mesh_count": 2,
+      "distinct_material_count": 2,
+      "size_bytes": 656816,
+      "sha256": "39eb1568310cc74778a81b87bfed0c13770c78ff0380b2add623e17c6e49fcbc",
+      "bounds_m": {
+        "min_xyz": [
+          -0.054,
+          -0.725,
+          -0.0485
+        ],
+        "max_xyz": [
+          0.054,
+          0.125,
+          0.0185
+        ],
+        "size_xyz": [
+          0.108,
+          0.85,
+          0.067
+        ]
+      },
+      "measured_edge_band": {
+        "y_m": -0.5,
+        "x_m": 0.0467654,
+        "front_to_back_m": 0.04
+      },
+      "meshes": [
+        {
+          "name": "Bat_Blade_and_Wooden_Splice",
+          "material": "English_Willow_Original",
+          "triangles": 276,
+          "vertices": 169
+        },
+        {
+          "name": "Bat_Rubber_Grip",
+          "material": "Dark_Rubber_Grip_Original",
+          "triangles": 108,
+          "vertices": 78
+        }
+      ],
+      "checks": {
+        "khronos_errors": 0,
+        "khronos_warnings": 0,
+        "zero_area_triangles": 0,
+        "zero_area_uv_triangles": 0,
+        "opposite_facing_vertex_normals": 0,
+        "boundary_edges_after_position_weld": 0,
+        "nonmanifold_edges_after_position_weld": 0,
+        "inconsistent_winding_edges_after_position_weld": 0,
+        "signed_enclosed_volume_m3_after_weld": 0.0025196701371348663,
+        "identity_node_transforms": true,
+        "reference_render_views": [
+          "angled"
+        ],
+        "reference_render_draw_calls": 2
+      }
+    }
+  ],
+  "validation": {
+    "khronos_gltf_validator": {
+      "version": "2.0.0-dev.3.10",
+      "result": "All three GLBs: 0 errors, 0 warnings, 0 infos, 0 hints."
+    },
+    "independent_geometry": "Decoded index/vertex buffers checked for counts, finite coordinates, dimensions, UV degeneracy, normal/tangent quality and winding. Topology results weld coincident positions to a 1e-7 m grid and therefore account for UV and material seams.",
+    "reference_visual_render": "Three.js 0.187.0 / headless Chromium software WebGL; LOD0 front, side, rear and angled; LOD1 and LOD2 angled; all embedded textures decoded. Two meshes rendered per full-model view.",
+    "unity_editor_tested": false,
+    "device_performance_tested": false,
+    "limitations": "No Unity Editor or target mobile device was available. Unity import, shader appearance, LOD thresholds and performance need project-specific verification."
+  },
+  "unity_setup": {
+    "importer": "Unity glTFast, com.unity.cloud.gltfast",
+    "lod_group": "Place each imported GLB under one root with identity transforms. Create an LODGroup and assign both renderers from the corresponding model to each level. Set screen-size thresholds in Unity; they are not embedded in the GLBs.",
+    "materials": "For mobile, assign shared material references across LOD instances where appropriate; verify PNG/normal-map support and player shader variants."
+  }
+}

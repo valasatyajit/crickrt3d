@@ -1,0 +1,411 @@
+{
+  "asset": "Cricket_Pitch",
+  "checks": {
+    "khronos_gltf_validator": {
+      "version": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "hints": 0
+    },
+    "independent_binary_geometry_and_markings": {
+      "file": "Cricket_Pitch.glb",
+      "file_size_bytes": 2547456,
+      "sha256": "1fbdfdc753e96f961e57228ece7a399057bddfbcc640142d0592e2aaad8d4bbc",
+      "triangles": 448,
+      "vertices_shared": 255,
+      "triangle_budget": 500,
+      "mesh_count": 1,
+      "material_slots": 2,
+      "triangles_by_material": {
+        "soil": 352,
+        "chalk": 96
+      },
+      "surface_bounds_min_m": [
+        -1.9299999475479126,
+        0.0,
+        -11.378399848937988
+      ],
+      "surface_bounds_max_m": [
+        1.9299999475479126,
+        0.0,
+        11.378399848937988
+      ],
+      "surface_bounds_size_m": [
+        3.859999895095825,
+        0.0,
+        22.756799697875977
+      ],
+      "pivot_m": [
+        0,
+        0,
+        0
+      ],
+      "y_range_m": [
+        0.0,
+        0.0
+      ],
+      "nominal_pitch_bounds_m": {
+        "x": [
+          -1.5240000486373901,
+          1.5240000486373901
+        ],
+        "z": [
+          -10.05840015411377,
+          10.05840015411377
+        ]
+      },
+      "nominal_pitch_width_m": 3.0480000972747803,
+      "wicket_centre_distance_m": 20.11680030822754,
+      "markings": {
+        "positive_Z": {
+          "wicket_centre_m": [
+            0,
+            0,
+            10.0584
+          ],
+          "bowling_crease_back_edge_z_m": 10.0584,
+          "bowling_crease_endpoints_x_m": [
+            -1.32,
+            1.32
+          ],
+          "bowling_crease_length_m": 2.64,
+          "popping_crease_back_edge_z_m": 8.8384,
+          "popping_crease_endpoints_x_m": [
+            -1.83,
+            1.83
+          ],
+          "popping_crease_length_m": 3.66,
+          "popping_offset_m": 1.2200000000000006,
+          "return_creases": [
+            {
+              "side": "negative_X",
+              "inside_edge_x_m": -1.32,
+              "paint_x_range_m": [
+                -1.35,
+                -1.32
+              ],
+              "paint_z_range_m": [
+                8.8384,
+                11.2784
+              ],
+              "length_m": 2.4399999999999995
+            },
+            {
+              "side": "positive_X",
+              "inside_edge_x_m": 1.32,
+              "paint_x_range_m": [
+                1.32,
+                1.35
+              ],
+              "paint_z_range_m": [
+                8.8384,
+                11.2784
+              ],
+              "length_m": 2.4399999999999995
+            }
+          ]
+        },
+        "negative_Z": {
+          "wicket_centre_m": [
+            0,
+            0,
+            -10.0584
+          ],
+          "bowling_crease_back_edge_z_m": -10.0584,
+          "bowling_crease_endpoints_x_m": [
+            -1.32,
+            1.32
+          ],
+          "bowling_crease_length_m": 2.64,
+          "popping_crease_back_edge_z_m": -8.8384,
+          "popping_crease_endpoints_x_m": [
+            -1.83,
+            1.83
+          ],
+          "popping_crease_length_m": 3.66,
+          "popping_offset_m": 1.2200000000000006,
+          "return_creases": [
+            {
+              "side": "negative_X",
+              "inside_edge_x_m": -1.32,
+              "paint_x_range_m": [
+                -1.35,
+                -1.32
+              ],
+              "paint_z_range_m": [
+                -11.2784,
+                -8.8384
+              ],
+              "length_m": 2.4399999999999995
+            },
+            {
+              "side": "positive_X",
+              "inside_edge_x_m": 1.32,
+              "paint_x_range_m": [
+                1.32,
+                1.35
+              ],
+              "paint_z_range_m": [
+                -11.2784,
+                -8.8384
+              ],
+              "length_m": 2.4399999999999995
+            }
+          ]
+        }
+      },
+      "marking_width_m": 0.03,
+      "paint_area_m2": 0.6707964317320148,
+      "surface_area_m2": 87.84124444651798,
+      "cell_counts_by_marking_type": {
+        "soil": 176,
+        "return": 12,
+        "bowling": 12,
+        "popping": 24
+      },
+      "geometry_quality": {
+        "all_positions_at_y_zero": true,
+        "normals_up": true,
+        "identity_node_transforms": true,
+        "boundary_edges_on_perimeter": 60,
+        "interior_nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "degenerate_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "surface_cells_unique_nonoverlapping": true,
+        "crease_pattern_symmetric_in_x_and_z": true,
+        "uv_tile_metres": 2.4,
+        "uv_wrap": "repeat"
+      },
+      "embedded_images": [
+        {
+          "name": "Pitch_Soil_BaseColor",
+          "width_px": 1024,
+          "height_px": 1024,
+          "encoded_bytes": 2051563,
+          "sha256": "1936b3e1e4ae90aa498bc262cc0bb4c5e247d99d6d0f1f5649844ea82af35e8f"
+        },
+        {
+          "name": "Pitch_Soil_Normal",
+          "width_px": 512,
+          "height_px": 512,
+          "encoded_bytes": 304829,
+          "sha256": "341da33d5f3e31d2f25e8703252d5686c88b5387132a038d267e8b5901c47bc2"
+        },
+        {
+          "name": "Pitch_Soil_MetallicRoughness",
+          "width_px": 512,
+          "height_px": 512,
+          "encoded_bytes": 133363,
+          "sha256": "de290d67855c944db70609f636c3304debad83cc1d20db58815acb6a79c9d399"
+        },
+        {
+          "name": "Crease_Chalk_BaseColor",
+          "width_px": 256,
+          "height_px": 256,
+          "encoded_bytes": 35610,
+          "sha256": "69f63217b896525afb87e6db45018481715073a1e6047562bb867472f82a9788"
+        }
+      ],
+      "material_details": [
+        {
+          "name": "Dry_Rolled_Soil",
+          "metallic_factor": 0,
+          "roughness_factor": 1,
+          "uses_normal_map": true
+        },
+        {
+          "name": "Matte_White_Crease",
+          "metallic_factor": 0,
+          "roughness_factor": 0.92,
+          "uses_normal_map": true
+        }
+      ],
+      "no_external_buffers": true,
+      "no_animations": true,
+      "no_skins": true,
+      "no_extensions": true,
+      "no_cameras": true
+    },
+    "threejs_renderer": {
+      "version": "0.187.0",
+      "view_count": 6,
+      "views": [
+        {
+          "view": "full_top",
+          "draw_calls": 2,
+          "triangles": 448,
+          "decoded_images": [
+            {
+              "width": 1024,
+              "height": 1024,
+              "name": "Pitch_Soil_BaseColor"
+            },
+            {
+              "width": 512,
+              "height": 512,
+              "name": "Pitch_Soil_Normal"
+            },
+            {
+              "width": 512,
+              "height": 512,
+              "name": "Pitch_Soil_MetallicRoughness"
+            },
+            {
+              "width": 256,
+              "height": 256,
+              "name": "Crease_Chalk_BaseColor"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "view": "full_angled",
+          "draw_calls": 2,
+          "triangles": 448,
+          "decoded_images": [
+            {
+              "width": 1024,
+              "height": 1024,
+              "name": "Pitch_Soil_BaseColor"
+            },
+            {
+              "width": 512,
+              "height": 512,
+              "name": "Pitch_Soil_Normal"
+            },
+            {
+              "width": 512,
+              "height": 512,
+              "name": "Pitch_Soil_MetallicRoughness"
+            },
+            {
+              "width": 256,
+              "height": 256,
+              "name": "Crease_Chalk_BaseColor"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "view": "end_plan",
+          "draw_calls": 2,
+          "triangles": 448,
+          "decoded_images": [
+            {
+              "width": 1024,
+              "height": 1024,
+              "name": "Pitch_Soil_BaseColor"
+            },
+            {
+              "width": 512,
+              "height": 512,
+              "name": "Pitch_Soil_Normal"
+            },
+            {
+              "width": 512,
+              "height": 512,
+              "name": "Pitch_Soil_MetallicRoughness"
+            },
+            {
+              "width": 256,
+              "height": 256,
+              "name": "Crease_Chalk_BaseColor"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "view": "end_perspective",
+          "draw_calls": 2,
+          "triangles": 448,
+          "decoded_images": [
+            {
+              "width": 1024,
+              "height": 1024,
+              "name": "Pitch_Soil_BaseColor"
+            },
+            {
+              "width": 512,
+              "height": 512,
+              "name": "Pitch_Soil_Normal"
+            },
+            {
+              "width": 512,
+              "height": 512,
+              "name": "Pitch_Soil_MetallicRoughness"
+            },
+            {
+              "width": 256,
+              "height": 256,
+              "name": "Crease_Chalk_BaseColor"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "view": "detail",
+          "draw_calls": 2,
+          "triangles": 448,
+          "decoded_images": [
+            {
+              "width": 1024,
+              "height": 1024,
+              "name": "Pitch_Soil_BaseColor"
+            },
+            {
+              "width": 512,
+              "height": 512,
+              "name": "Pitch_Soil_Normal"
+            },
+            {
+              "width": 512,
+              "height": 512,
+              "name": "Pitch_Soil_MetallicRoughness"
+            },
+            {
+              "width": 256,
+              "height": 256,
+              "name": "Crease_Chalk_BaseColor"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "view": "low",
+          "draw_calls": 2,
+          "triangles": 448,
+          "decoded_images": [
+            {
+              "width": 1024,
+              "height": 1024,
+              "name": "Pitch_Soil_BaseColor"
+            },
+            {
+              "width": 512,
+              "height": 512,
+              "name": "Pitch_Soil_Normal"
+            },
+            {
+              "width": 512,
+              "height": 512,
+              "name": "Pitch_Soil_MetallicRoughness"
+            },
+            {
+              "width": 256,
+              "height": 256,
+              "name": "Crease_Chalk_BaseColor"
+            }
+          ],
+          "errors": []
+        }
+      ]
+    }
+  },
+  "test_limitations": {
+    "unity_editor_tested": false,
+    "mobile_device_tested": false,
+    "unity_physics_tested": false
+  }
+}
