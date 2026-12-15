@@ -1,4 +1,4 @@
-# Repository audit — 14 December 2026
+# Repository audit — 15 December 2026
 
 ## Verified GitHub observations
 - Repository: `valasatyajit/crickrt3d`; default branch: `main`.
@@ -15,7 +15,7 @@
 ## Integration risks and next decisions
 1. **Blocking — compile:** Restore/create `MeterSystem` and `BallController` or isolate the older GameManager prototype script, then confirm Console is clean.
 2. **Blocking — package:** Install and validate glTFast for Unity 6.3; inspect import errors before building a scene.
-3. **Version alignment:** The companion PR updates `ProjectVersion.txt` to `6000.3.0f1` as a *placeholder patch version within the confirmed 6.3 series*. **Satu must update this to the exact version installed before merging or opening the project.**
+3. **Version alignment:** **This documentation PR does not change `ProjectVersion.txt`.** Satu should confirm the exact installed Unity 6.3 patch version, then update the project setting in a separate, reviewed change. Do not guess the patch version.
 4. **Scenes:** Test automated editor scene creation on a disposable scene; it has not been verified in the Unity Editor.
 5. **Physics:** Add/verify scripts in a separate PR with explicit compilation & gameplay test results.
 6. **Git hygiene:** Add Unity `.gitignore`, commit imported `.meta` and relevant project settings, and use Git LFS if assets start exceeding convenient Git history sizes.
