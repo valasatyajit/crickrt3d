@@ -14,7 +14,6 @@ public interface ICricketGameManager
     void ToggleSide();
 }
 
-[Unity.Scripting.LifecycleManagement.AutoStaticsCleanup]
 public partial class CricketGameManager : MonoBehaviour, ICricketGameManager
 {
     public static CricketGameManager Instance { get; private set; }
@@ -58,7 +57,8 @@ public partial class CricketGameManager : MonoBehaviour, ICricketGameManager
         if (Instance == null) Instance = this;
         else Destroy(gameObject);
 
-        InitializePool();
+        if (ballPrefab != null) InitializePool();
+        else Debug.LogWarning("CricketGameManager: assign a ball prefab before bowling.");
         resetDelay = new WaitForSeconds(2f);
     }
 
@@ -72,7 +72,7 @@ public partial class CricketGameManager : MonoBehaviour, ICricketGameManager
     {
         HandleMarkerMovement();
 
-        if (Input.GetKeyDown(KeyCode.Space) && canBowl)
+        if (Input.GetKeyDown(KeyCode.Space) && canBowl && meter != null && bounceMarker != null && ballPrefab != null && spawnLeft != null && spawnRight != null)
         {
             Bowl();
         }
@@ -80,7 +80,7 @@ public partial class CricketGameManager : MonoBehaviour, ICricketGameManager
 
     void UpdateBowlerPosition()
     {
-        if (bowlerModel != null)
+        if (bowlerModel != null && spawnLeft != null && spawnRight != null)
         {
             Transform targetSpawn = isLeftOfWicket ? spawnLeft : spawnRight;
             Vector3 newPos = new Vector3(targetSpawn.position.x, bowlerModel.position.y, targetSpawn.position.z);
@@ -101,6 +101,7 @@ public partial class CricketGameManager : MonoBehaviour, ICricketGameManager
 
     GameObject GetBallFromPool(Vector3 position)
     {
+        if (ballPool == null || ballPool.Count == 0) return null;
         GameObject ball = ballPool.Dequeue();
         ball.transform.position = position;
         ballPool.Enqueue(ball);
@@ -109,12 +110,15 @@ public partial class CricketGameManager : MonoBehaviour, ICricketGameManager
 
     public void Bowl()
     {
+        if (!canBowl || meter == null || bounceMarker == null || spawnLeft == null || spawnRight == null || ballPrefab == null) { Debug.LogWarning("CricketGameManager: references not assigned; skip bowl."); return; }
         canBowl = false;
         float accuracy = meter.GetAccuracy();
         Transform sp = isLeftOfWicket ? spawnLeft : spawnRight;
         GameObject ball = GetBallFromPool(sp.position);
+        if (ball == null) { canBowl = true; return; }
         Rigidbody rb = ball.GetComponent<Rigidbody>();
         BallController bc = ball.GetComponent<BallController>();
+        if (rb == null || bc == null) { Debug.LogError("Ball prefab needs Rigidbody and BallController."); canBowl = true; return; }
         bc.ResetPhysics();
 
         float distance = Vector3.Distance(sp.position, bounceMarker.position);
@@ -144,6 +148,7 @@ public partial class CricketGameManager : MonoBehaviour, ICricketGameManager
 
     void HandleMarkerMovement()
     {
+        if (bounceMarker == null) return;
         float h = Input.GetAxis("Horizontal");
         float v = Input.GetAxis("Vertical");
 
