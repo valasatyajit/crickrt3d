@@ -1,0 +1,876 @@
+{
+  "status": "PASS",
+  "independent_binary_and_geometry_audit": {
+    "status": "PASS",
+    "method": "Independent binary GLB decoding, triangle/index/attribute checks, projected outfield distance, portal ray samples and modular seam comparison",
+    "field_used_for_fit": {
+      "file": "Cricket_Outfield.glb",
+      "sha256": "4dad6f2255c0aed8134af71d4791c5404ed4538afbd77286b1069ea4462ceac3",
+      "footprint_bounds_xz_m": [
+        -70.0,
+        -75.0,
+        70.0,
+        75.0
+      ],
+      "convex_outer_boundary_matches_actual_mesh": true,
+      "separate_asset_not_embedded": true
+    },
+    "lods": [
+      {
+        "file": "Cricket_Stadium_Section.glb",
+        "lod": 0,
+        "file_size_bytes": 2030552,
+        "sha256": "413babe557c21afb728c2e85f3a6f1e61b2fe00294a373c7baa4d6bc1319f620",
+        "triangles": 13950,
+        "vertices_render": 27900,
+        "triangle_budget": 15000,
+        "meshes": [
+          {
+            "name": "01_Structure_Terraces_Stairs_Tunnels_Supports",
+            "triangles": 4458,
+            "vertices": 8916,
+            "material": "01_Natural_Concrete"
+          },
+          {
+            "name": "02_Lower_and_Upper_Tier_Seats",
+            "triangles": 8600,
+            "vertices": 17200,
+            "material": "02_Blue_and_Neutral_Seat_Atlas"
+          },
+          {
+            "name": "03_Steel_Railings",
+            "triangles": 592,
+            "vertices": 1184,
+            "material": "03_Painted_Steel_and_Canopy"
+          },
+          {
+            "name": "04_Canopy_and_Steel_Trusses",
+            "triangles": 300,
+            "vertices": 600,
+            "material": "03_Painted_Steel_and_Canopy"
+          }
+        ],
+        "material_slots": 3,
+        "bounds_m": {
+          "min": [
+            -28.470094680786133,
+            0.0,
+            82.10369873046875
+          ],
+          "max": [
+            28.470094680786133,
+            21.1200008392334,
+            110.0
+          ],
+          "size": [
+            56.940189361572266,
+            21.1200008392334,
+            27.89630126953125
+          ]
+        },
+        "vertex_radial_range_m": [
+          84.99999621412582,
+          110.00000356315181
+        ],
+        "angular_range_degrees": [
+          -15.000000963971797,
+          15.000000963971797
+        ],
+        "pivot_m": [
+          0,
+          0,
+          0
+        ],
+        "geometry_quality": {
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "minimum_triangle_area_m2": 0.0060498977309438725,
+          "minimum_normal_dot_face_normal": 0.999999970163743,
+          "max_normal_unit_length_error": 2.9824881564444183e-08,
+          "max_tangent_orthogonality_or_length_error": 2.982712166144097e-08,
+          "minimum_textured_triangle_abs_uv_determinant": 0.006309962043815176,
+          "identity_scene_node_transforms": true,
+          "all_meshes_inside_30_degree_wedge": true,
+          "portal_ray_samples_with_clear_27m_path": 18,
+          "portal_ray_intersections": 0
+        },
+        "actual_outfield_clearance": {
+          "min_projected_radius_m": 84.9949408215831,
+          "min_plan_clearance_to_actual_outfield_m": 9.995475769042969,
+          "closest_module_rotation_index": 0,
+          "closest_segment_xz_m": [
+            [
+              0.0,
+              75.0
+            ],
+            [
+              0.0,
+              84.99547576904297
+            ]
+          ],
+          "separation_is_in_XZ_projection_conservative_for_3D": true,
+          "tested_module_rotations": 12,
+          "candidate_edges_per_rotation": 680,
+          "all_edges_per_module": 41850
+        },
+        "tier_geometry": {
+          "lower_seat_triangles": 3984,
+          "upper_seat_triangles": 4616,
+          "modeled_rows_per_tier": [
+            12,
+            12
+          ],
+          "lod0_approximate_chairs_per_section": 2150,
+          "lod1_lod2_use_textured_strips": false
+        },
+        "materials": [
+          {
+            "name": "01_Natural_Concrete",
+            "alpha_mode": "OPAQUE",
+            "double_sided": false,
+            "metallic_factor": 0,
+            "roughness_factor": 0.96,
+            "base_color_texture": true,
+            "normal_texture": false
+          },
+          {
+            "name": "02_Blue_and_Neutral_Seat_Atlas",
+            "alpha_mode": "OPAQUE",
+            "double_sided": true,
+            "metallic_factor": 0,
+            "roughness_factor": 0.76,
+            "base_color_texture": true,
+            "normal_texture": true
+          },
+          {
+            "name": "03_Painted_Steel_and_Canopy",
+            "alpha_mode": "OPAQUE",
+            "double_sided": false,
+            "metallic_factor": 0.12,
+            "roughness_factor": 0.68,
+            "base_color_texture": false,
+            "normal_texture": false
+          }
+        ],
+        "embedded_images": [
+          {
+            "name": "Stadium_Concrete_BaseColor",
+            "width_px": 512,
+            "height_px": 512,
+            "encoded_bytes": 161888,
+            "sha256": "194e476e51bb3b34f6388dfff540aab487587629b74d4ba62d098863e588579b"
+          },
+          {
+            "name": "Stadium_Seat_Atlas_BaseColor",
+            "width_px": 512,
+            "height_px": 512,
+            "encoded_bytes": 174314,
+            "sha256": "015f4179fa3371df719e09d1b92562ff3999d9b735fbf34cae576064d7d52e44"
+          },
+          {
+            "name": "Stadium_Seat_Atlas_Normal",
+            "width_px": 512,
+            "height_px": 512,
+            "encoded_bytes": 4885,
+            "sha256": "c1d24f2f9aa40896d09432eca0d70e9e9fd732b58bb349e900674cc6b6c4ffc6"
+          }
+        ],
+        "external_buffer_or_image_files": false,
+        "animations": false,
+        "skins": false,
+        "cameras": false,
+        "physics_or_colliders": false
+      },
+      {
+        "file": "Cricket_Stadium_Section_LOD1.glb",
+        "lod": 1,
+        "file_size_bytes": 834584,
+        "sha256": "e7afbd2fee22102643beb495a0187f174eef697b351477e1bf9e198a6857a73d",
+        "triangles": 4538,
+        "vertices_render": 9076,
+        "triangle_budget": 6000,
+        "meshes": [
+          {
+            "name": "01_Structure_Terraces_Stairs_Tunnels_Supports",
+            "triangles": 2934,
+            "vertices": 5868,
+            "material": "01_Natural_Concrete"
+          },
+          {
+            "name": "02_Lower_and_Upper_Tier_Seats",
+            "triangles": 1056,
+            "vertices": 2112,
+            "material": "02_Blue_and_Neutral_Seat_Atlas"
+          },
+          {
+            "name": "03_Steel_Railings",
+            "triangles": 360,
+            "vertices": 720,
+            "material": "03_Painted_Steel_and_Canopy"
+          },
+          {
+            "name": "04_Canopy_and_Steel_Trusses",
+            "triangles": 188,
+            "vertices": 376,
+            "material": "03_Painted_Steel_and_Canopy"
+          }
+        ],
+        "material_slots": 3,
+        "bounds_m": {
+          "min": [
+            -28.470094680786133,
+            0.0,
+            82.10369873046875
+          ],
+          "max": [
+            28.470094680786133,
+            21.1200008392334,
+            110.0
+          ],
+          "size": [
+            56.940189361572266,
+            21.1200008392334,
+            27.89630126953125
+          ]
+        },
+        "vertex_radial_range_m": [
+          84.99999633326564,
+          110.00000356315181
+        ],
+        "angular_range_degrees": [
+          -15.000000963971797,
+          15.000000963971797
+        ],
+        "pivot_m": [
+          0,
+          0,
+          0
+        ],
+        "geometry_quality": {
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "minimum_triangle_area_m2": 0.0060498977309438725,
+          "minimum_normal_dot_face_normal": 0.9999999711558959,
+          "max_normal_unit_length_error": 2.957964517769085e-08,
+          "max_tangent_orthogonality_or_length_error": 2.8842144672580616e-08,
+          "minimum_textured_triangle_abs_uv_determinant": 0.006309962043815176,
+          "identity_scene_node_transforms": true,
+          "all_meshes_inside_30_degree_wedge": true,
+          "portal_ray_samples_with_clear_27m_path": 18,
+          "portal_ray_intersections": 0
+        },
+        "actual_outfield_clearance": {
+          "min_projected_radius_m": 84.9640532928842,
+          "min_plan_clearance_to_actual_outfield_m": 9.974293687334322,
+          "closest_module_rotation_index": 0,
+          "closest_segment_xz_m": [
+            [
+              -1.8300000429153442,
+              74.974365234375
+            ],
+            [
+              -2.0911048457075014,
+              84.9452407647964
+            ]
+          ],
+          "separation_is_in_XZ_projection_conservative_for_3D": true,
+          "tested_module_rotations": 12,
+          "candidate_edges_per_rotation": 423,
+          "all_edges_per_module": 13614
+        },
+        "tier_geometry": {
+          "lower_seat_triangles": 528,
+          "upper_seat_triangles": 528,
+          "modeled_rows_per_tier": [
+            12,
+            12
+          ],
+          "lod0_approximate_chairs_per_section": null,
+          "lod1_lod2_use_textured_strips": true
+        },
+        "materials": [
+          {
+            "name": "01_Natural_Concrete",
+            "alpha_mode": "OPAQUE",
+            "double_sided": false,
+            "metallic_factor": 0,
+            "roughness_factor": 0.96,
+            "base_color_texture": true,
+            "normal_texture": false
+          },
+          {
+            "name": "02_Blue_and_Neutral_Seat_Atlas",
+            "alpha_mode": "OPAQUE",
+            "double_sided": true,
+            "metallic_factor": 0,
+            "roughness_factor": 0.76,
+            "base_color_texture": true,
+            "normal_texture": true
+          },
+          {
+            "name": "03_Painted_Steel_and_Canopy",
+            "alpha_mode": "OPAQUE",
+            "double_sided": false,
+            "metallic_factor": 0.12,
+            "roughness_factor": 0.68,
+            "base_color_texture": false,
+            "normal_texture": false
+          }
+        ],
+        "embedded_images": [
+          {
+            "name": "Stadium_Concrete_BaseColor",
+            "width_px": 512,
+            "height_px": 512,
+            "encoded_bytes": 161888,
+            "sha256": "194e476e51bb3b34f6388dfff540aab487587629b74d4ba62d098863e588579b"
+          },
+          {
+            "name": "Stadium_Seat_Atlas_BaseColor",
+            "width_px": 512,
+            "height_px": 512,
+            "encoded_bytes": 174314,
+            "sha256": "015f4179fa3371df719e09d1b92562ff3999d9b735fbf34cae576064d7d52e44"
+          },
+          {
+            "name": "Stadium_Seat_Atlas_Normal",
+            "width_px": 512,
+            "height_px": 512,
+            "encoded_bytes": 4885,
+            "sha256": "c1d24f2f9aa40896d09432eca0d70e9e9fd732b58bb349e900674cc6b6c4ffc6"
+          }
+        ],
+        "external_buffer_or_image_files": false,
+        "animations": false,
+        "skins": false,
+        "cameras": false,
+        "physics_or_colliders": false
+      },
+      {
+        "file": "Cricket_Stadium_Section_LOD2.glb",
+        "lod": 2,
+        "file_size_bytes": 503120,
+        "sha256": "1094d9a37967d143291e0d673c6ed5fcb1129d45755c0a2fb0179e7cab82c7ed",
+        "triangles": 1492,
+        "vertices_render": 2984,
+        "triangle_budget": 1500,
+        "meshes": [
+          {
+            "name": "01_Structure_Terraces_Stairs_Tunnels_Supports",
+            "triangles": 1184,
+            "vertices": 2368,
+            "material": "01_Natural_Concrete"
+          },
+          {
+            "name": "02_Lower_and_Upper_Tier_Seats",
+            "triangles": 192,
+            "vertices": 384,
+            "material": "02_Blue_and_Neutral_Seat_Atlas"
+          },
+          {
+            "name": "03_Steel_Railings",
+            "triangles": 48,
+            "vertices": 96,
+            "material": "03_Painted_Steel_and_Canopy"
+          },
+          {
+            "name": "04_Canopy_and_Steel_Trusses",
+            "triangles": 68,
+            "vertices": 136,
+            "material": "03_Painted_Steel_and_Canopy"
+          }
+        ],
+        "material_slots": 3,
+        "bounds_m": {
+          "min": [
+            -28.470094680786133,
+            0.0,
+            82.10369873046875
+          ],
+          "max": [
+            28.470094680786133,
+            21.1200008392334,
+            110.0
+          ],
+          "size": [
+            56.940189361572266,
+            21.1200008392334,
+            27.89630126953125
+          ]
+        },
+        "vertex_radial_range_m": [
+          84.99999669221135,
+          110.00000356315181
+        ],
+        "angular_range_degrees": [
+          -15.000000963971797,
+          15.000000963971797
+        ],
+        "pivot_m": [
+          0,
+          0,
+          0
+        ],
+        "geometry_quality": {
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "minimum_triangle_area_m2": 0.0060498977309438725,
+          "minimum_normal_dot_face_normal": 0.9999999711576646,
+          "max_normal_unit_length_error": 2.8842144672580616e-08,
+          "max_tangent_orthogonality_or_length_error": 2.8842144672580616e-08,
+          "minimum_textured_triangle_abs_uv_determinant": 0.006309962043815176,
+          "identity_scene_node_transforms": true,
+          "all_meshes_inside_30_degree_wedge": true,
+          "portal_ray_samples_with_clear_27m_path": 18,
+          "portal_ray_intersections": 0
+        },
+        "actual_outfield_clearance": {
+          "min_projected_radius_m": 84.72137451171875,
+          "min_plan_clearance_to_actual_outfield_m": 9.72137451171875,
+          "closest_module_rotation_index": 0,
+          "closest_segment_xz_m": [
+            [
+              0.0,
+              75.0
+            ],
+            [
+              0.0,
+              84.72137451171875
+            ]
+          ],
+          "separation_is_in_XZ_projection_conservative_for_3D": true,
+          "tested_module_rotations": 12,
+          "candidate_edges_per_rotation": 242,
+          "all_edges_per_module": 4476
+        },
+        "tier_geometry": {
+          "lower_seat_triangles": 96,
+          "upper_seat_triangles": 96,
+          "modeled_rows_per_tier": [
+            6,
+            6
+          ],
+          "lod0_approximate_chairs_per_section": null,
+          "lod1_lod2_use_textured_strips": true
+        },
+        "materials": [
+          {
+            "name": "01_Natural_Concrete",
+            "alpha_mode": "OPAQUE",
+            "double_sided": false,
+            "metallic_factor": 0,
+            "roughness_factor": 0.96,
+            "base_color_texture": true,
+            "normal_texture": false
+          },
+          {
+            "name": "02_Blue_and_Neutral_Seat_Atlas",
+            "alpha_mode": "OPAQUE",
+            "double_sided": true,
+            "metallic_factor": 0,
+            "roughness_factor": 0.76,
+            "base_color_texture": true,
+            "normal_texture": true
+          },
+          {
+            "name": "03_Painted_Steel_and_Canopy",
+            "alpha_mode": "OPAQUE",
+            "double_sided": false,
+            "metallic_factor": 0.12,
+            "roughness_factor": 0.68,
+            "base_color_texture": false,
+            "normal_texture": false
+          }
+        ],
+        "embedded_images": [
+          {
+            "name": "Stadium_Concrete_BaseColor",
+            "width_px": 512,
+            "height_px": 512,
+            "encoded_bytes": 161888,
+            "sha256": "194e476e51bb3b34f6388dfff540aab487587629b74d4ba62d098863e588579b"
+          },
+          {
+            "name": "Stadium_Seat_Atlas_BaseColor",
+            "width_px": 512,
+            "height_px": 512,
+            "encoded_bytes": 174314,
+            "sha256": "015f4179fa3371df719e09d1b92562ff3999d9b735fbf34cae576064d7d52e44"
+          },
+          {
+            "name": "Stadium_Seat_Atlas_Normal",
+            "width_px": 512,
+            "height_px": 512,
+            "encoded_bytes": 4885,
+            "sha256": "c1d24f2f9aa40896d09432eca0d70e9e9fd732b58bb349e900674cc6b6c4ffc6"
+          }
+        ],
+        "external_buffer_or_image_files": false,
+        "animations": false,
+        "skins": false,
+        "cameras": false,
+        "physics_or_colliders": false
+      }
+    ],
+    "modular_boundary_checks": {
+      "distinct_segments_per_boundary": 146,
+      "segments_by_named_mesh": {
+        "01_Structure_Terraces_Stairs_Tunnels_Supports": 138,
+        "03_Steel_Railings": 4,
+        "04_Canopy_and_Steel_Trusses": 4
+      },
+      "same_and_mixed_lod_pairs_tested": 9,
+      "neighbor_boundaries_tested": 12,
+      "compared_rotated_endpoints": 31536,
+      "max_rotated_endpoint_gap_m": 3.403945852458858e-06,
+      "boundary_uv_repeat_and_vertex_color_match": true,
+      "duplicate_faces_on_boundary": 0,
+      "all_left_and_right_boundary_segment_sets_match": true,
+      "note": "Different LODs simplify interior seats, terraces and canopy facets; popping and a lighting change at LOD transitions remain possible."
+    },
+    "limitations": [
+      "Open architectural surfaces are intentional; this is not a watertight engineering model.",
+      "A sampled ray test is not a game-engine navigation, collision, accessibility or safety certification.",
+      "Mixed LODs share boundary profiles but differ within their sections; LOD transitions can be visible.",
+      "No Unity Editor import, player build, mobile GPU/device profiling, lighting bake or gameplay test was performed."
+    ]
+  },
+  "khronos_gltf_validator": {
+    "status": "PASS",
+    "results": [
+      {
+        "file": "Cricket_Stadium_Section.glb",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "hints": 0,
+        "validator_detected_triangles": 13950,
+        "validator_detected_draw_calls": 4
+      },
+      {
+        "file": "Cricket_Stadium_Section_LOD1.glb",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "hints": 0,
+        "validator_detected_triangles": 4538,
+        "validator_detected_draw_calls": 4
+      },
+      {
+        "file": "Cricket_Stadium_Section_LOD2.glb",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "hints": 0,
+        "validator_detected_triangles": 1492,
+        "validator_detected_draw_calls": 4
+      }
+    ]
+  },
+  "threejs_playwright_reference_renders": {
+    "status": "PASS",
+    "view_count": 17,
+    "views": [
+      {
+        "view": "module_front",
+        "lod": 0,
+        "assembly": false,
+        "mixed": false,
+        "instances_lod_indices": [
+          0
+        ],
+        "draw_calls_in_this_view": 4,
+        "rendered_triangles_in_this_view": 13950,
+        "browser_errors": []
+      },
+      {
+        "view": "module_aerial",
+        "lod": 0,
+        "assembly": false,
+        "mixed": false,
+        "instances_lod_indices": [
+          0
+        ],
+        "draw_calls_in_this_view": 4,
+        "rendered_triangles_in_this_view": 13950,
+        "browser_errors": []
+      },
+      {
+        "view": "seat_close",
+        "lod": 0,
+        "assembly": false,
+        "mixed": false,
+        "instances_lod_indices": [
+          0
+        ],
+        "draw_calls_in_this_view": 4,
+        "rendered_triangles_in_this_view": 13950,
+        "browser_errors": []
+      },
+      {
+        "view": "tunnels",
+        "lod": 0,
+        "assembly": false,
+        "mixed": false,
+        "instances_lod_indices": [
+          0
+        ],
+        "draw_calls_in_this_view": 4,
+        "rendered_triangles_in_this_view": 13950,
+        "browser_errors": []
+      },
+      {
+        "view": "tunnel_inside",
+        "lod": 0,
+        "assembly": false,
+        "mixed": false,
+        "instances_lod_indices": [
+          0
+        ],
+        "draw_calls_in_this_view": 4,
+        "rendered_triangles_in_this_view": 13950,
+        "browser_errors": []
+      },
+      {
+        "view": "tunnel_outside",
+        "lod": 0,
+        "assembly": false,
+        "mixed": false,
+        "instances_lod_indices": [
+          0
+        ],
+        "draw_calls_in_this_view": 4,
+        "rendered_triangles_in_this_view": 13950,
+        "browser_errors": []
+      },
+      {
+        "view": "rear",
+        "lod": 0,
+        "assembly": false,
+        "mixed": false,
+        "instances_lod_indices": [
+          0
+        ],
+        "draw_calls_in_this_view": 4,
+        "rendered_triangles_in_this_view": 13950,
+        "browser_errors": []
+      },
+      {
+        "view": "assembly_aerial",
+        "lod": 0,
+        "assembly": true,
+        "mixed": false,
+        "instances_lod_indices": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "draw_calls_in_this_view": 48,
+        "rendered_triangles_in_this_view": 167400,
+        "browser_errors": []
+      },
+      {
+        "view": "assembly_interior",
+        "lod": 0,
+        "assembly": true,
+        "mixed": false,
+        "instances_lod_indices": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "draw_calls_in_this_view": 18,
+        "rendered_triangles_in_this_view": 69150,
+        "browser_errors": []
+      },
+      {
+        "view": "assembly_field",
+        "lod": 0,
+        "assembly": true,
+        "mixed": false,
+        "instances_lod_indices": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "draw_calls_in_this_view": 51,
+        "rendered_triangles_in_this_view": 168692,
+        "browser_errors": []
+      },
+      {
+        "view": "lod_front",
+        "lod": 1,
+        "assembly": false,
+        "mixed": false,
+        "instances_lod_indices": [
+          1
+        ],
+        "draw_calls_in_this_view": 4,
+        "rendered_triangles_in_this_view": 4538,
+        "browser_errors": []
+      },
+      {
+        "view": "lod_front",
+        "lod": 2,
+        "assembly": false,
+        "mixed": false,
+        "instances_lod_indices": [
+          2
+        ],
+        "draw_calls_in_this_view": 4,
+        "rendered_triangles_in_this_view": 1492,
+        "browser_errors": []
+      },
+      {
+        "view": "assembly_aerial",
+        "lod": 2,
+        "assembly": true,
+        "mixed": false,
+        "instances_lod_indices": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "draw_calls_in_this_view": 48,
+        "rendered_triangles_in_this_view": 17904,
+        "browser_errors": []
+      },
+      {
+        "view": "assembly_mixed",
+        "lod": 0,
+        "assembly": true,
+        "mixed": true,
+        "instances_lod_indices": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        "draw_calls_in_this_view": 48,
+        "rendered_triangles_in_this_view": 79920,
+        "browser_errors": []
+      },
+      {
+        "view": "assembly_join_01",
+        "lod": 0,
+        "assembly": true,
+        "mixed": true,
+        "instances_lod_indices": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        "draw_calls_in_this_view": 8,
+        "rendered_triangles_in_this_view": 18488,
+        "browser_errors": []
+      },
+      {
+        "view": "assembly_join_12",
+        "lod": 0,
+        "assembly": true,
+        "mixed": true,
+        "instances_lod_indices": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        "draw_calls_in_this_view": 8,
+        "rendered_triangles_in_this_view": 6030,
+        "browser_errors": []
+      },
+      {
+        "view": "assembly_join_20",
+        "lod": 0,
+        "assembly": true,
+        "mixed": true,
+        "instances_lod_indices": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        "draw_calls_in_this_view": 8,
+        "rendered_triangles_in_this_view": 15442,
+        "browser_errors": []
+      }
+    ],
+    "note": "Headless browser visual/reference tests, not Unity performance measurements."
+  },
+  "not_performed": [
+    "Unity Editor import or script execution",
+    "Unity player build",
+    "mobile hardware profiling",
+    "gameplay or navigation tests",
+    "real-world structural, fire, accessibility or egress certification"
+  ]
+}
