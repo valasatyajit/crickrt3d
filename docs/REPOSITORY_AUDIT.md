@@ -19,13 +19,13 @@
 4. **Scenes:** Test automated editor scene creation on a disposable scene; it has not been verified in the Unity Editor.
 5. **Physics:** V1 script files are now staged in this PR; require compilation and gameplay test results.
 6. **Git hygiene:** Add Unity `.gitignore`, commit imported `.meta` and relevant project settings, and use Git LFS if assets start exceeding convenient Git history sizes.
-7. **Safety:** Preserve `main` until Satu verifies a usable build. New Stadium *metadata* updated, but the three new GLB binary uploads are still pending and MUST be completed before merging, otherwise metadata and geometry will mismatch.
+7. **Safety:** Preserve `main` until Satu verifies a usable build. New Stadium metadata and all three GLB binaries are now synced to this branch; Satu must verify import and assembly before merging.
 
 ## Test checklist (Satu)
 - [ ] Confirm exact `6000.3.x` editor build and sync ProjectVersion.
 - [ ] Fresh clone and open `Cricket-3D-Starter` in Unity Hub.
 - [ ] Capture Console errors and resolve missing symbols.
-- [ ] Replace all THREE Stadium GLBs using the prepared upload ZIP, then confirm glTFast import with one ball and the stadium model.
+- [ ] Verify the three NEW Stadium GLBs now on this development branch, then confirm glTFast import with one ball and the stadium model.
 - [ ] Check GLB scale, materials, collision boundaries, camera and LODs.
 - [ ] Run `Tools > Cricket 3D > Build Prototype`, save generated scene.
 - [ ] Test ball movement and collision in Play Mode.
