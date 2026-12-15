@@ -1,668 +1,830 @@
 {
-  "asset": "Fictional modular two-tier cricket stadium section",
-  "asset_version": "1.0",
-  "format": "glTF 2.0 binary (.glb), embedded PNG textures",
-  "target": "Unity 6.7 with a compatible glTF importer; not Editor-tested",
-  "units": "metres",
-  "axis_system": {
-    "file_handedness": "right-handed (glTF 2.0)",
-    "up": "+Y",
-    "section_centre": "+Z",
-    "angle_definition": "x = r*sin(theta), z = r*cos(theta); theta increases toward +X",
-    "source_angle_degrees": [
+  "asset": "Fictional modern Indian-style international cricket stadium: repeatable 30-degree seating module (two tiers, aisles, railings, access tunnels, roof canopy)",
+  "format": "glTF 2.0 binary (.glb), embedded textures, opaque materials only",
+  "units": "meters (1 unit = 1 m)",
+  "up_axis": "+Y",
+  "no_content": [
+    "spectators",
+    "floodlights",
+    "pitch / playing field",
+    "scoreboard",
+    "logos, team or stadium names, text"
+  ],
+  "pivot": {
+    "location": "stadium centre / module rotation point (0,0,0), on the ground level (y = 0)",
+    "transform": "every node has an identity transform; rotation and scale applied"
+  },
+  "module": {
+    "angular_width_deg": 30,
+    "modules_per_stadium": 12,
+    "angle_convention": "phi is measured in the XZ plane from +Z toward +X: x = r*sin(phi), z = r*cos(phi). In Unity a +Y rotation of +30 degrees moves +Z toward +X, the same direction.",
+    "module_0_span_deg": [
       -15,
       15
     ],
-    "source_pivot_m": [
+    "centre_line": "+Z axis",
+    "boundary_planes_deg": "15 + 30*j (planes through the Y axis); shared faces: none, surfaces simply end on the boundary and continue in the neighbour",
+    "module_k_rotation_euler_y_deg": [
       0,
-      0,
-      0
+      30,
+      60,
+      90,
+      120,
+      150,
+      180,
+      210,
+      240,
+      270,
+      300,
+      330
     ],
-    "all_source_node_transforms_identity": true,
-    "unity_import_note": "Let the importer perform handedness conversion; do not add an extra manual mirror."
-  },
-  "module_design": {
-    "radial_interval_nominal_m": [
-      85,
-      110
-    ],
-    "angle_degrees": 30,
-    "modules_per_complete_bowl": 12,
-    "max_height_m": 21.12,
-    "section_aabb_lod0_m": {
-      "min": [
-        -28.470094680786133,
-        0.0,
-        82.10369873046875
+    "module_k_span_deg": [
+      [
+        -15,
+        15
       ],
-      "max": [
-        28.470094680786133,
-        21.1200008392334,
-        110.0
+      [
+        15,
+        45
       ],
-      "size": [
-        56.940189361572266,
-        21.1200008392334,
-        27.89630126953125
+      [
+        45,
+        75
+      ],
+      [
+        75,
+        105
+      ],
+      [
+        105,
+        135
+      ],
+      [
+        135,
+        165
+      ],
+      [
+        165,
+        195
+      ],
+      [
+        195,
+        225
+      ],
+      [
+        225,
+        255
+      ],
+      [
+        255,
+        285
+      ],
+      [
+        285,
+        315
+      ],
+      [
+        315,
+        345
       ]
+    ],
+    "boundary_vertex_alignment": "surfaces end exactly on the boundary planes with identical vertex positions on both sides (measured mismatch <= 3 micrometres; railing tube ends meet within about 1 mm)",
+    "mirror_symmetry": "geometry is exactly mirror-symmetric about the X = 0 plane, so the glTF-to-Unity handedness conversion (X or Z flip) does not change the wedge: the 12 wedge centres stay at multiples of 30 degrees"
+  },
+  "target_vs_actual": {
+    "inner_seating_radius_m": {
+      "target": 85,
+      "actual": 85.0
     },
+    "outer_radius_m": {
+      "target": 110,
+      "actual": "110.0 facade (fins to 110.5, roof canopy to 110.4)"
+    },
+    "max_height_m": {
+      "target": 22,
+      "actual": 22.0
+    },
+    "ground_oval": "150 x 140 m oval (half-axes 75 / 70 m) sits inside the inner radius: clearance to the barrier wall is 10.0 m (long axis) and 15.0 m (short axis) for any rotation of the oval"
+  },
+  "architecture": {
     "lower_tier": {
-      "rows_at_lod0_lod1": 12,
-      "row_depth_m": 0.9,
-      "seating_row_rise_m": 0.38,
-      "nominal_seating_front_y_m": 2.6,
-      "aisle_rises_per_row_lod0_lod1": 2
+      "rows": 12,
+      "tread_depth_m": 0.8,
+      "radius_range_m": [
+        85.0,
+        94.6
+      ],
+      "tread_height_range_m": [
+        1.0,
+        4.64
+      ],
+      "riser_range_m": [
+        0.295,
+        0.36
+      ],
+      "front_barrier_wall_height_m": 1.0
+    },
+    "cross_aisle": {
+      "radius_range_m": [
+        94.6,
+        97.2
+      ],
+      "level_y_m": 4.64,
+      "width_m": 2.6,
+      "headroom_under_upper_tier_m": 2.7
     },
     "upper_tier": {
-      "rows_at_lod0_lod1": 12,
-      "row_depth_m": 0.9,
-      "seating_row_rise_m": 0.46,
-      "nominal_seating_front_y_m": 8.3,
-      "aisle_rises_per_row_lod0_lod1": 3
+      "rows": 12,
+      "tread_depth_m": 0.8,
+      "radius_range_m": [
+        97.2,
+        106.8
+      ],
+      "tread_height_range_m": [
+        7.84,
+        12.91
+      ],
+      "riser_range_m": [
+        0.44,
+        0.48
+      ],
+      "front_fascia": "blue painted slab edge, no text"
     },
-    "concourse_nominal_y_m": 7.16,
-    "lod0_chairs_per_section_approx": 2150,
-    "portal_passages_per_section": 2,
-    "portal_nominal_angle_centres_degrees": [
-      -7.5,
-      7.5
-    ],
-    "portal_width_degrees": 2,
-    "portal_nominal_roof_y_m": 2.25,
-    "portal_floor_y_m": 0.025,
-    "portal_radial_range_m": [
-      85,
-      110
-    ],
-    "boundary_aisles": "half aisle at each 30-degree boundary, joining to neighbouring half",
-    "caveat": "Open, visually oriented architectural surfaces; not a watertight or certified engineering/egress model."
+    "top_gangway": {
+      "radius_range_m": [
+        106.8,
+        108.4
+      ],
+      "level_y_m": 12.91
+    },
+    "back_wall": {
+      "inner_radius_m": 108.4,
+      "outer_facade_radius_m": 110.0,
+      "top_y_m": 15.91
+    },
+    "roof_canopy": {
+      "radius_range_m": [
+        100.0,
+        110.4
+      ],
+      "underside_y_m": [
+        17.6,
+        21.55
+      ],
+      "top_y_m": [
+        18.05,
+        22.0
+      ],
+      "thickness_m": 0.45,
+      "supports": "3 steel columns (0.6 x 0.6 m) per module at radius 109.6 m, radial steel beams, diagonal braces (LOD0)"
+    },
+    "aisles": {
+      "per_module": 3,
+      "centre_lines_deg": [
+        -10.0,
+        0.0,
+        10.0
+      ],
+      "width_m_at_r85": 1.34,
+      "width_m_at_r110": 1.73,
+      "spacing_deg": 10,
+      "note": "aisles repeat every 10 degrees around the whole stadium (36 aisles); the six seat blocks per tier and module join across module boundaries into equal 9.1 degree blocks"
+    },
+    "access_tunnels": {
+      "per_module": 6,
+      "lower": {
+        "count": 3,
+        "wall_radius_m": 97.2,
+        "opening_w_m": 2.37,
+        "opening_h_m": 2.4,
+        "recess_depth_m": 4.0
+      },
+      "upper": {
+        "count": 3,
+        "wall_radius_m": 108.4,
+        "opening_w_m": 2.65,
+        "opening_h_m": 2.4,
+        "recess_depth_m": 1.4
+      },
+      "note": "tunnels are dark recesses aligned with the aisles; the concourse behind them is not modelled (no hidden interior geometry)"
+    },
+    "railings": "aisle handrails on both sides of every aisle (both tiers), tier-front rails on the barrier wall and the upper-tier fascia; painted steel",
+    "facade": "exterior concrete wall with 3 structural fins per module (aligned with the aisles) and, in LOD0, two belt courses",
+    "sightlines": {
+      "method": "each row is raised so its seated eye (1.15 m) sees the focal point (boundary rope, 75 m from the centre) over the head of the row in front with C-value 0.12 m",
+      "c_value_lower_min_max_m": [
+        0.119,
+        0.122
+      ],
+      "c_value_upper_min_max_m": [
+        0.118,
+        0.122
+      ],
+      "upper_tier_front_row_clearance_over_last_lower_row_m": 1.85
+    },
+    "seats": "seat pans/backrests are baked into a seat atlas texture (0.5 m seat pitch); no individually modelled seats. Seat colours: lower tier royal blue with a neutral white row, mid-blue end blocks; upper tier navy with a light-grey row and slate top rows"
   },
-  "models": [
-    {
+  "meshes": {
+    "Seating_Lower_Tier": "seat pans, backrests, risers of the lower tier",
+    "Seating_Upper_Tier": "seat pans, backrests, risers of the upper tier",
+    "Concrete_Stairs_Aisles": "aisle stairs of both tiers",
+    "Structure_Concrete_Core": "front barrier wall, cross aisle, wall under the upper tier, slab fascia, top gangway, back wall, wall cap",
+    "Access_Tunnels": "vomitory recesses (dark interior)",
+    "Facade_Exterior": "outer wall, fins, belt courses",
+    "Railings_Steel": "aisle handrails, posts, tier-front railings",
+    "Structure_Steel_Supports": "roof columns, beams, braces",
+    "Roof_Canopy": "roof top, underside and edge fascias"
+  },
+  "materials": {
+    "count": 4,
+    "slots": [
+      {
+        "name": "Seating_Atlas",
+        "use": "seat pans and backrests",
+        "textures": "atlas of 8 colour strips (128 px tall each at 1024), u repeats every 2.0 m (4 seats); strips: 0 royal blue, 1 navy, 2 sky blue, 3 white-neutral, 4 light grey, 5 dark grey, 6 mid blue, 7 slate"
+      },
+      {
+        "name": "Concrete_Natural",
+        "use": "stairs, risers, walls, facade, cross aisle",
+        "textures": "seamless tiling (2.0 x 2.0 m): natural concrete with formwork joints and tie holes"
+      },
+      {
+        "name": "Steel_Painted",
+        "use": "railings, columns, beams",
+        "textures": "seamless tiling (1.0 x 1.0 m), light-grey painted steel"
+      },
+      {
+        "name": "Facade_Roof_Atlas",
+        "use": "roof, fascia, tunnel interiors, barrier hoarding",
+        "textures": "atlas of 8 strips, u repeats every 4.0 m; 0 roof top, 1 roof underside, 2 blue fascia, 3 tunnel dark, 4 neutral/blue hoarding panel"
+      }
+    ],
+    "workflow": "metallic-roughness; ORM packed (R = AO, G = roughness, B = metallic); tangent-space normal maps; alphaMode OPAQUE on every material; sampler: repeat",
+    "uv": "world-scale UVs (repeat), atlas materials keep v inside their strip so only u tiles"
+  },
+  "lods": {
+    "LOD0": {
       "file": "Cricket_Stadium_Section.glb",
-      "lod": 0,
-      "file_size_bytes": 2030552,
-      "sha256": "413babe557c21afb728c2e85f3a6f1e61b2fe00294a373c7baa4d6bc1319f620",
-      "triangles": 13950,
+      "file_size_bytes": 2404700,
+      "triangles": 11304,
       "triangle_budget": 15000,
-      "vertices_render": 27900,
+      "vertices": 22356,
       "meshes": [
-        {
-          "name": "01_Structure_Terraces_Stairs_Tunnels_Supports",
-          "triangles": 4458,
-          "vertices": 8916,
-          "material": "01_Natural_Concrete"
-        },
-        {
-          "name": "02_Lower_and_Upper_Tier_Seats",
-          "triangles": 8600,
-          "vertices": 17200,
-          "material": "02_Blue_and_Neutral_Seat_Atlas"
-        },
-        {
-          "name": "03_Steel_Railings",
-          "triangles": 592,
-          "vertices": 1184,
-          "material": "03_Painted_Steel_and_Canopy"
-        },
-        {
-          "name": "04_Canopy_and_Steel_Trusses",
-          "triangles": 300,
-          "vertices": 600,
-          "material": "03_Painted_Steel_and_Canopy"
-        }
+        "Seating_Lower_Tier",
+        "Seating_Upper_Tier",
+        "Concrete_Stairs_Aisles",
+        "Structure_Concrete_Core",
+        "Access_Tunnels",
+        "Facade_Exterior",
+        "Railings_Steel",
+        "Structure_Steel_Supports",
+        "Roof_Canopy"
       ],
-      "material_slots": 3,
-      "bounds_m": {
-        "min": [
-          -28.470094680786133,
-          0.0,
-          82.10369873046875
-        ],
-        "max": [
-          28.470094680786133,
-          21.1200008392334,
-          110.0
-        ],
-        "size": [
-          56.940189361572266,
-          21.1200008392334,
-          27.89630126953125
-        ]
+      "mesh_triangles": {
+        "Seating_Lower_Tier": 1296,
+        "Seating_Lower_Tier_1": 396,
+        "Seating_Upper_Tier": 1296,
+        "Seating_Upper_Tier_1": 396,
+        "Concrete_Stairs_Aisles": 276,
+        "Structure_Concrete_Core": 114,
+        "Structure_Concrete_Core_1": 72,
+        "Access_Tunnels": 60,
+        "Facade_Exterior": 150,
+        "Railings_Steel": 7104,
+        "Structure_Steel_Supports": 96,
+        "Roof_Canopy": 48
       },
-      "vertex_radial_range_m": [
-        84.99999621412582,
-        110.00000356315181
+      "material_slots": 4,
+      "materials": [
+        "Seating_Atlas",
+        "Concrete_Natural",
+        "Steel_Painted",
+        "Facade_Roof_Atlas"
       ],
-      "angular_range_degrees": [
-        -15.000000963971797,
-        15.000000963971797
+      "primitives_draw_calls": 12,
+      "alphaModes": [
+        "OPAQUE"
       ],
-      "pivot_m": [
-        0,
-        0,
-        0
-      ],
-      "tier_geometry": {
-        "lower_seat_triangles": 3984,
-        "upper_seat_triangles": 4616,
-        "modeled_rows_per_tier": [
-          12,
-          12
-        ],
-        "lod0_approximate_chairs_per_section": 2150,
-        "lod1_lod2_use_textured_strips": false
-      },
-      "actual_outfield_clearance": {
-        "min_projected_radius_m": 84.9949408215831,
-        "min_plan_clearance_to_actual_outfield_m": 9.995475769042969,
-        "closest_module_rotation_index": 0,
-        "closest_segment_xz_m": [
-          [
-            0.0,
-            75.0
+      "texture_resolutions_px": {
+        "Seating_Atlas": {
+          "baseColor": [
+            1024,
+            1024
           ],
-          [
-            0.0,
-            84.99547576904297
+          "orm": [
+            1024,
+            1024
+          ],
+          "normal": [
+            1024,
+            1024
           ]
-        ],
-        "separation_is_in_XZ_projection_conservative_for_3D": true,
-        "tested_module_rotations": 12,
-        "candidate_edges_per_rotation": 680,
-        "all_edges_per_module": 41850
+        },
+        "Concrete_Natural": {
+          "baseColor": [
+            512,
+            512
+          ],
+          "orm": [
+            512,
+            512
+          ],
+          "normal": [
+            512,
+            512
+          ]
+        },
+        "Steel_Painted": {
+          "baseColor": [
+            256,
+            256
+          ],
+          "orm": [
+            256,
+            256
+          ],
+          "normal": [
+            256,
+            256
+          ]
+        },
+        "Facade_Roof_Atlas": {
+          "baseColor": [
+            1024,
+            1024
+          ],
+          "orm": [
+            1024,
+            1024
+          ],
+          "normal": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "measured": {
+        "radius_min_m": 85.0,
+        "radius_max_m": 110.5,
+        "height_max_m": 22.0,
+        "height_min_m": 0.0,
+        "phi_min_deg": -15.00037,
+        "phi_max_deg": 15.00037
+      },
+      "seam_alignment": {
+        "Seating_Lower_Tier": {
+          "boundary_vertices_plus15": 72,
+          "boundary_vertices_minus15": 72,
+          "max_mismatch_m": 3e-06
+        },
+        "Seating_Lower_Tier_1": {
+          "boundary_vertices_plus15": 22,
+          "boundary_vertices_minus15": 22,
+          "max_mismatch_m": 3e-06
+        },
+        "Seating_Upper_Tier": {
+          "boundary_vertices_plus15": 72,
+          "boundary_vertices_minus15": 72,
+          "max_mismatch_m": 3e-06
+        },
+        "Seating_Upper_Tier_1": {
+          "boundary_vertices_plus15": 22,
+          "boundary_vertices_minus15": 22,
+          "max_mismatch_m": 3e-06
+        },
+        "Concrete_Stairs_Aisles": {
+          "boundary_vertices": 0
+        },
+        "Structure_Concrete_Core": {
+          "boundary_vertices_plus15": 12,
+          "boundary_vertices_minus15": 14,
+          "max_mismatch_m": 2e-06
+        },
+        "Structure_Concrete_Core_1": {
+          "boundary_vertices_plus15": 6,
+          "boundary_vertices_minus15": 7,
+          "max_mismatch_m": 2e-06
+        },
+        "Access_Tunnels": {
+          "boundary_vertices": 0
+        },
+        "Facade_Exterior": {
+          "boundary_vertices_plus15": 14,
+          "boundary_vertices_minus15": 14,
+          "max_mismatch_m": 1e-06
+        },
+        "Railings_Steel": {
+          "boundary_vertices_plus15": 64,
+          "boundary_vertices_minus15": 64,
+          "max_mismatch_m": 0.00109
+        },
+        "Structure_Steel_Supports": {
+          "boundary_vertices": 0
+        },
+        "Roof_Canopy": {
+          "boundary_vertices_plus15": 8,
+          "boundary_vertices_minus15": 8,
+          "max_mismatch_m": 3e-06
+        }
+      },
+      "mirror_symmetry_max_deviation_m": {
+        "Seating_Lower_Tier": 0.0,
+        "Seating_Lower_Tier_1": 0.0,
+        "Seating_Upper_Tier": 0.0,
+        "Seating_Upper_Tier_1": 0.0,
+        "Concrete_Stairs_Aisles": 0.0,
+        "Structure_Concrete_Core": 0.0,
+        "Structure_Concrete_Core_1": 0.0,
+        "Access_Tunnels": 0.0,
+        "Facade_Exterior": 0.0,
+        "Railings_Steel": 0.0,
+        "Structure_Steel_Supports": 0.0,
+        "Roof_Canopy": 0.0
+      },
+      "faces_wound_against_normals": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "gltf_validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
       }
     },
-    {
+    "LOD1": {
       "file": "Cricket_Stadium_Section_LOD1.glb",
-      "lod": 1,
-      "file_size_bytes": 834584,
-      "sha256": "e7afbd2fee22102643beb495a0187f174eef697b351477e1bf9e198a6857a73d",
-      "triangles": 4538,
+      "file_size_bytes": 1320072,
+      "triangles": 3084,
       "triangle_budget": 6000,
-      "vertices_render": 9076,
+      "vertices": 6240,
       "meshes": [
-        {
-          "name": "01_Structure_Terraces_Stairs_Tunnels_Supports",
-          "triangles": 2934,
-          "vertices": 5868,
-          "material": "01_Natural_Concrete"
-        },
-        {
-          "name": "02_Lower_and_Upper_Tier_Seats",
-          "triangles": 1056,
-          "vertices": 2112,
-          "material": "02_Blue_and_Neutral_Seat_Atlas"
-        },
-        {
-          "name": "03_Steel_Railings",
-          "triangles": 360,
-          "vertices": 720,
-          "material": "03_Painted_Steel_and_Canopy"
-        },
-        {
-          "name": "04_Canopy_and_Steel_Trusses",
-          "triangles": 188,
-          "vertices": 376,
-          "material": "03_Painted_Steel_and_Canopy"
-        }
+        "Seating_Lower_Tier",
+        "Seating_Upper_Tier",
+        "Concrete_Stairs_Aisles",
+        "Structure_Concrete_Core",
+        "Access_Tunnels",
+        "Facade_Exterior",
+        "Railings_Steel",
+        "Structure_Steel_Supports",
+        "Roof_Canopy"
       ],
-      "material_slots": 3,
-      "bounds_m": {
-        "min": [
-          -28.470094680786133,
-          0.0,
-          82.10369873046875
-        ],
-        "max": [
-          28.470094680786133,
-          21.1200008392334,
-          110.0
-        ],
-        "size": [
-          56.940189361572266,
-          21.1200008392334,
-          27.89630126953125
-        ]
+      "mesh_triangles": {
+        "Seating_Lower_Tier": 288,
+        "Seating_Lower_Tier_1": 132,
+        "Seating_Upper_Tier": 288,
+        "Seating_Upper_Tier_1": 132,
+        "Concrete_Stairs_Aisles": 276,
+        "Structure_Concrete_Core": 90,
+        "Structure_Concrete_Core_1": 36,
+        "Access_Tunnels": 60,
+        "Facade_Exterior": 42,
+        "Railings_Steel": 1632,
+        "Structure_Steel_Supports": 60,
+        "Roof_Canopy": 48
       },
-      "vertex_radial_range_m": [
-        84.99999633326564,
-        110.00000356315181
+      "material_slots": 4,
+      "materials": [
+        "Seating_Atlas",
+        "Concrete_Natural",
+        "Steel_Painted",
+        "Facade_Roof_Atlas"
       ],
-      "angular_range_degrees": [
-        -15.000000963971797,
-        15.000000963971797
+      "primitives_draw_calls": 12,
+      "alphaModes": [
+        "OPAQUE"
       ],
-      "pivot_m": [
-        0,
-        0,
-        0
-      ],
-      "tier_geometry": {
-        "lower_seat_triangles": 528,
-        "upper_seat_triangles": 528,
-        "modeled_rows_per_tier": [
-          12,
-          12
-        ],
-        "lod0_approximate_chairs_per_section": null,
-        "lod1_lod2_use_textured_strips": true
-      },
-      "actual_outfield_clearance": {
-        "min_projected_radius_m": 84.9640532928842,
-        "min_plan_clearance_to_actual_outfield_m": 9.974293687334322,
-        "closest_module_rotation_index": 0,
-        "closest_segment_xz_m": [
-          [
-            -1.8300000429153442,
-            74.974365234375
+      "texture_resolutions_px": {
+        "Seating_Atlas": {
+          "baseColor": [
+            512,
+            512
           ],
-          [
-            -2.0911048457075014,
-            84.9452407647964
+          "orm": [
+            512,
+            512
+          ],
+          "normal": [
+            512,
+            512
           ]
-        ],
-        "separation_is_in_XZ_projection_conservative_for_3D": true,
-        "tested_module_rotations": 12,
-        "candidate_edges_per_rotation": 423,
-        "all_edges_per_module": 13614
+        },
+        "Concrete_Natural": {
+          "baseColor": [
+            512,
+            512
+          ],
+          "orm": [
+            512,
+            512
+          ],
+          "normal": [
+            512,
+            512
+          ]
+        },
+        "Steel_Painted": {
+          "baseColor": [
+            256,
+            256
+          ],
+          "orm": [
+            256,
+            256
+          ],
+          "normal": [
+            256,
+            256
+          ]
+        },
+        "Facade_Roof_Atlas": {
+          "baseColor": [
+            512,
+            512
+          ],
+          "orm": [
+            512,
+            512
+          ],
+          "normal": [
+            512,
+            512
+          ]
+        }
+      },
+      "measured": {
+        "radius_min_m": 85.0,
+        "radius_max_m": 110.5,
+        "height_max_m": 22.0,
+        "height_min_m": 0.0,
+        "phi_min_deg": -15.00073,
+        "phi_max_deg": 15.00073
+      },
+      "seam_alignment": {
+        "Seating_Lower_Tier": {
+          "boundary_vertices_plus15": 48,
+          "boundary_vertices_minus15": 48,
+          "max_mismatch_m": 3e-06
+        },
+        "Seating_Lower_Tier_1": {
+          "boundary_vertices_plus15": 22,
+          "boundary_vertices_minus15": 22,
+          "max_mismatch_m": 3e-06
+        },
+        "Seating_Upper_Tier": {
+          "boundary_vertices_plus15": 48,
+          "boundary_vertices_minus15": 48,
+          "max_mismatch_m": 3e-06
+        },
+        "Seating_Upper_Tier_1": {
+          "boundary_vertices_plus15": 22,
+          "boundary_vertices_minus15": 22,
+          "max_mismatch_m": 3e-06
+        },
+        "Concrete_Stairs_Aisles": {
+          "boundary_vertices": 0
+        },
+        "Structure_Concrete_Core": {
+          "boundary_vertices_plus15": 12,
+          "boundary_vertices_minus15": 12,
+          "max_mismatch_m": 2e-06
+        },
+        "Structure_Concrete_Core_1": {
+          "boundary_vertices_plus15": 6,
+          "boundary_vertices_minus15": 6,
+          "max_mismatch_m": 2e-06
+        },
+        "Access_Tunnels": {
+          "boundary_vertices": 0
+        },
+        "Facade_Exterior": {
+          "boundary_vertices_plus15": 2,
+          "boundary_vertices_minus15": 2,
+          "max_mismatch_m": 1e-06
+        },
+        "Railings_Steel": {
+          "boundary_vertices": 0
+        },
+        "Structure_Steel_Supports": {
+          "boundary_vertices": 0
+        },
+        "Roof_Canopy": {
+          "boundary_vertices_plus15": 8,
+          "boundary_vertices_minus15": 8,
+          "max_mismatch_m": 3e-06
+        }
+      },
+      "mirror_symmetry_max_deviation_m": {
+        "Seating_Lower_Tier": 0.0,
+        "Seating_Lower_Tier_1": 0.0,
+        "Seating_Upper_Tier": 0.0,
+        "Seating_Upper_Tier_1": 0.0,
+        "Concrete_Stairs_Aisles": 0.0,
+        "Structure_Concrete_Core": 0.0,
+        "Structure_Concrete_Core_1": 0.0,
+        "Access_Tunnels": 0.0,
+        "Facade_Exterior": 0.0,
+        "Railings_Steel": 0.0,
+        "Structure_Steel_Supports": 0.0,
+        "Roof_Canopy": 0.0
+      },
+      "faces_wound_against_normals": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "gltf_validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
       }
     },
-    {
+    "LOD2": {
       "file": "Cricket_Stadium_Section_LOD2.glb",
-      "lod": 2,
-      "file_size_bytes": 503120,
-      "sha256": "1094d9a37967d143291e0d673c6ed5fcb1129d45755c0a2fb0179e7cab82c7ed",
-      "triangles": 1492,
+      "file_size_bytes": 304388,
+      "triangles": 302,
       "triangle_budget": 1500,
-      "vertices_render": 2984,
+      "vertices": 666,
       "meshes": [
-        {
-          "name": "01_Structure_Terraces_Stairs_Tunnels_Supports",
-          "triangles": 1184,
-          "vertices": 2368,
-          "material": "01_Natural_Concrete"
-        },
-        {
-          "name": "02_Lower_and_Upper_Tier_Seats",
-          "triangles": 192,
-          "vertices": 384,
-          "material": "02_Blue_and_Neutral_Seat_Atlas"
-        },
-        {
-          "name": "03_Steel_Railings",
-          "triangles": 48,
-          "vertices": 96,
-          "material": "03_Painted_Steel_and_Canopy"
-        },
-        {
-          "name": "04_Canopy_and_Steel_Trusses",
-          "triangles": 68,
-          "vertices": 136,
-          "material": "03_Painted_Steel_and_Canopy"
-        }
+        "Seating_Lower_Tier",
+        "Seating_Upper_Tier",
+        "Concrete_Stairs_Aisles",
+        "Structure_Concrete_Core",
+        "Access_Tunnels",
+        "Facade_Exterior",
+        "Structure_Steel_Supports",
+        "Roof_Canopy"
       ],
-      "material_slots": 3,
-      "bounds_m": {
-        "min": [
-          -28.470094680786133,
-          0.0,
-          82.10369873046875
-        ],
-        "max": [
-          28.470094680786133,
-          21.1200008392334,
-          110.0
-        ],
-        "size": [
-          56.940189361572266,
-          21.1200008392334,
-          27.89630126953125
-        ]
+      "mesh_triangles": {
+        "Seating_Lower_Tier": 24,
+        "Seating_Upper_Tier": 24,
+        "Concrete_Stairs_Aisles": 36,
+        "Structure_Concrete_Core": 86,
+        "Structure_Concrete_Core_1": 30,
+        "Access_Tunnels": 12,
+        "Facade_Exterior": 18,
+        "Structure_Steel_Supports": 24,
+        "Roof_Canopy": 48
       },
-      "vertex_radial_range_m": [
-        84.99999669221135,
-        110.00000356315181
+      "material_slots": 4,
+      "materials": [
+        "Seating_Atlas",
+        "Concrete_Natural",
+        "Steel_Painted",
+        "Facade_Roof_Atlas"
       ],
-      "angular_range_degrees": [
-        -15.000000963971797,
-        15.000000963971797
+      "primitives_draw_calls": 9,
+      "alphaModes": [
+        "OPAQUE"
       ],
-      "pivot_m": [
-        0,
-        0,
-        0
-      ],
-      "tier_geometry": {
-        "lower_seat_triangles": 96,
-        "upper_seat_triangles": 96,
-        "modeled_rows_per_tier": [
-          6,
-          6
-        ],
-        "lod0_approximate_chairs_per_section": null,
-        "lod1_lod2_use_textured_strips": true
-      },
-      "actual_outfield_clearance": {
-        "min_projected_radius_m": 84.72137451171875,
-        "min_plan_clearance_to_actual_outfield_m": 9.72137451171875,
-        "closest_module_rotation_index": 0,
-        "closest_segment_xz_m": [
-          [
-            0.0,
-            75.0
+      "texture_resolutions_px": {
+        "Seating_Atlas": {
+          "baseColor": [
+            256,
+            256
           ],
-          [
-            0.0,
-            84.72137451171875
+          "orm": [
+            256,
+            256
+          ],
+          "normal": [
+            256,
+            256
           ]
-        ],
-        "separation_is_in_XZ_projection_conservative_for_3D": true,
-        "tested_module_rotations": 12,
-        "candidate_edges_per_rotation": 242,
-        "all_edges_per_module": 4476
+        },
+        "Concrete_Natural": {
+          "baseColor": [
+            256,
+            256
+          ],
+          "orm": [
+            256,
+            256
+          ],
+          "normal": [
+            256,
+            256
+          ]
+        },
+        "Steel_Painted": {
+          "baseColor": [
+            128,
+            128
+          ],
+          "orm": [
+            128,
+            128
+          ],
+          "normal": [
+            128,
+            128
+          ]
+        },
+        "Facade_Roof_Atlas": {
+          "baseColor": [
+            256,
+            256
+          ],
+          "orm": [
+            256,
+            256
+          ],
+          "normal": [
+            256,
+            256
+          ]
+        }
+      },
+      "measured": {
+        "radius_min_m": 85.0,
+        "radius_max_m": 110.4,
+        "height_max_m": 22.0,
+        "height_min_m": 0.0,
+        "phi_min_deg": -15.0,
+        "phi_max_deg": 15.0
+      },
+      "seam_alignment": {
+        "Seating_Lower_Tier": {
+          "boundary_vertices_plus15": 6,
+          "boundary_vertices_minus15": 6,
+          "max_mismatch_m": 2e-06
+        },
+        "Seating_Upper_Tier": {
+          "boundary_vertices_plus15": 6,
+          "boundary_vertices_minus15": 6,
+          "max_mismatch_m": 2e-06
+        },
+        "Concrete_Stairs_Aisles": {
+          "boundary_vertices": 0
+        },
+        "Structure_Concrete_Core": {
+          "boundary_vertices_plus15": 12,
+          "boundary_vertices_minus15": 12,
+          "max_mismatch_m": 2e-06
+        },
+        "Structure_Concrete_Core_1": {
+          "boundary_vertices_plus15": 6,
+          "boundary_vertices_minus15": 6,
+          "max_mismatch_m": 2e-06
+        },
+        "Access_Tunnels": {
+          "boundary_vertices": 0
+        },
+        "Facade_Exterior": {
+          "boundary_vertices_plus15": 2,
+          "boundary_vertices_minus15": 2,
+          "max_mismatch_m": 1e-06
+        },
+        "Structure_Steel_Supports": {
+          "boundary_vertices": 0
+        },
+        "Roof_Canopy": {
+          "boundary_vertices_plus15": 8,
+          "boundary_vertices_minus15": 8,
+          "max_mismatch_m": 3e-06
+        }
+      },
+      "mirror_symmetry_max_deviation_m": {
+        "Seating_Lower_Tier": 0.0,
+        "Seating_Upper_Tier": 0.0,
+        "Concrete_Stairs_Aisles": 0.0,
+        "Structure_Concrete_Core": 0.0,
+        "Structure_Concrete_Core_1": 0.0,
+        "Access_Tunnels": 0.0,
+        "Facade_Exterior": 0.0,
+        "Structure_Steel_Supports": 0.0,
+        "Roof_Canopy": 0.0
+      },
+      "faces_wound_against_normals": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "gltf_validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
       }
     }
-  ],
-  "distinct_material_count": 3,
-  "mesh_primitives_and_material_assignments_per_lod": 4,
-  "material_details": [
-    {
-      "name": "01_Natural_Concrete",
-      "alpha_mode": "OPAQUE",
-      "double_sided": false,
-      "metallic_factor": 0,
-      "roughness_factor": 0.96,
-      "base_color_texture": true,
-      "normal_texture": false
-    },
-    {
-      "name": "02_Blue_and_Neutral_Seat_Atlas",
-      "alpha_mode": "OPAQUE",
-      "double_sided": true,
-      "metallic_factor": 0,
-      "roughness_factor": 0.76,
-      "base_color_texture": true,
-      "normal_texture": true
-    },
-    {
-      "name": "03_Painted_Steel_and_Canopy",
-      "alpha_mode": "OPAQUE",
-      "double_sided": false,
-      "metallic_factor": 0.12,
-      "roughness_factor": 0.68,
-      "base_color_texture": false,
-      "normal_texture": false
-    }
-  ],
-  "images_embedded_identically_in_each_lod": [
-    {
-      "name": "Stadium_Concrete_BaseColor",
-      "width_px": 512,
-      "height_px": 512,
-      "encoded_bytes": 161888,
-      "sha256": "194e476e51bb3b34f6388dfff540aab487587629b74d4ba62d098863e588579b"
-    },
-    {
-      "name": "Stadium_Seat_Atlas_BaseColor",
-      "width_px": 512,
-      "height_px": 512,
-      "encoded_bytes": 174314,
-      "sha256": "015f4179fa3371df719e09d1b92562ff3999d9b735fbf34cae576064d7d52e44"
-    },
-    {
-      "name": "Stadium_Seat_Atlas_Normal",
-      "width_px": 512,
-      "height_px": 512,
-      "encoded_bytes": 4885,
-      "sha256": "c1d24f2f9aa40896d09432eca0d70e9e9fd732b58bb349e900674cc6b6c4ffc6"
-    }
-  ],
-  "texture_sampling": {
-    "concrete": "repeat U and V",
-    "seat_base_color_and_normal": "repeat U; clamp V",
-    "normal_map": "tangent-space, linear data"
   },
-  "assembly": {
-    "pivot_is_stadium_centre_not_section_centre": true,
-    "instances": [
-      {
-        "section": "Section_00",
-        "local_position_m": [
-          0,
-          0,
-          0
-        ],
-        "local_rotation_y_degrees": 0,
-        "local_scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      {
-        "section": "Section_01",
-        "local_position_m": [
-          0,
-          0,
-          0
-        ],
-        "local_rotation_y_degrees": 30,
-        "local_scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      {
-        "section": "Section_02",
-        "local_position_m": [
-          0,
-          0,
-          0
-        ],
-        "local_rotation_y_degrees": 60,
-        "local_scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      {
-        "section": "Section_03",
-        "local_position_m": [
-          0,
-          0,
-          0
-        ],
-        "local_rotation_y_degrees": 90,
-        "local_scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      {
-        "section": "Section_04",
-        "local_position_m": [
-          0,
-          0,
-          0
-        ],
-        "local_rotation_y_degrees": 120,
-        "local_scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      {
-        "section": "Section_05",
-        "local_position_m": [
-          0,
-          0,
-          0
-        ],
-        "local_rotation_y_degrees": 150,
-        "local_scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      {
-        "section": "Section_06",
-        "local_position_m": [
-          0,
-          0,
-          0
-        ],
-        "local_rotation_y_degrees": 180,
-        "local_scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      {
-        "section": "Section_07",
-        "local_position_m": [
-          0,
-          0,
-          0
-        ],
-        "local_rotation_y_degrees": 210,
-        "local_scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      {
-        "section": "Section_08",
-        "local_position_m": [
-          0,
-          0,
-          0
-        ],
-        "local_rotation_y_degrees": 240,
-        "local_scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      {
-        "section": "Section_09",
-        "local_position_m": [
-          0,
-          0,
-          0
-        ],
-        "local_rotation_y_degrees": 270,
-        "local_scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      {
-        "section": "Section_10",
-        "local_position_m": [
-          0,
-          0,
-          0
-        ],
-        "local_rotation_y_degrees": 300,
-        "local_scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      {
-        "section": "Section_11",
-        "local_position_m": [
-          0,
-          0,
-          0
-        ],
-        "local_rotation_y_degrees": 330,
-        "local_scale": [
-          1,
-          1,
-          1
-        ]
-      }
-    ],
-    "additional_translation_per_section": "none",
-    "setup_guide": "README_Unity.md",
-    "optional_editor_helper": "Editor/CricketStadiumAssembler.cs",
-    "lod_group_configured_in_glbs": false,
-    "suggested_unverified_unity_lod_screen_heights": [
-      0.55,
-      0.16,
-      0.01
-    ],
-    "uniform_full_bowl_triangles": {
-      "LOD0": 167400,
-      "LOD1": 54456,
-      "LOD2": 17904
-    },
-    "seam_test": {
-      "distinct_segments_per_boundary": 146,
-      "segments_by_named_mesh": {
-        "01_Structure_Terraces_Stairs_Tunnels_Supports": 138,
-        "03_Steel_Railings": 4,
-        "04_Canopy_and_Steel_Trusses": 4
-      },
-      "same_and_mixed_lod_pairs_tested": 9,
-      "neighbor_boundaries_tested": 12,
-      "compared_rotated_endpoints": 31536,
-      "max_rotated_endpoint_gap_m": 3.403945852458858e-06,
-      "boundary_uv_repeat_and_vertex_color_match": true,
-      "duplicate_faces_on_boundary": 0,
-      "all_left_and_right_boundary_segment_sets_match": true,
-      "note": "Different LODs simplify interior seats, terraces and canopy facets; popping and a lighting change at LOD transitions remain possible."
-    }
+  "lod_recommendation": {
+    "LOD0": "screen height >= about 25 %",
+    "LOD1": "about 8 % to 25 %",
+    "LOD2": "about 1 % to 8 % (also usable as a shared MeshCollider-free proxy)",
+    "cull_below": "about 0.5 %",
+    "cracks": "LOD2 replaces stepped rows by ramps, so mixed LOD levels between neighbouring modules can show hairline cracks along the 15-degree boundaries; use short cross-fades or switch neighbours together"
   },
-  "integration": {
-    "tested_separate_outfield": {
-      "file": "Cricket_Outfield.glb",
-      "sha256": "4dad6f2255c0aed8134af71d4791c5404ed4538afbd77286b1069ea4462ceac3",
-      "footprint_bounds_xz_m": [
-        -70.0,
-        -75.0,
-        70.0,
-        75.0
-      ],
-      "convex_outer_boundary_matches_actual_mesh": true,
-      "separate_asset_not_embedded": true
-    },
-    "min_actual_outfield_plan_clearance_m": {
-      "LOD0": 9.995475769042969,
-      "LOD1": 9.974293687334322,
-      "LOD2": 9.72137451171875
-    },
-    "outfield_pitch_rope_not_included": true,
-    "unfilled_space_between_field_and_stadium_is_intentional": true
-  },
-  "excluded": [
-    "spectators",
-    "playing field",
-    "pitch",
-    "scoreboard",
-    "floodlights",
-    "logos",
-    "baked lighting",
-    "physics",
-    "colliders",
-    "animation"
+  "assembly_twelve_sections": [
+    "1. Create an empty root GameObject 'Cricket_Stadium' at the centre of the cricket ground (the centre of the 150 x 140 m oval), position (0,0,0), rotation (0,0,0), scale (1,1,1); ground level must be y = 0.",
+    "2. Import Cricket_Stadium_Section.glb (LOD0), _LOD1 and _LOD2. Put the three roots under one GameObject 'Stadium_Section' with a LODGroup (LOD0/LOD1/LOD2 with the screen heights above).",
+    "3. Make that a prefab. Instantiate it 12 times as children of 'Cricket_Stadium', all at position (0,0,0), scale 1, with rotation (0, 30*k, 0) for k = 0..11 (0, 30, 60, ... 330 degrees). Do not move the instances; the pivot is already the stadium centre.",
+    "4. Every module covers phi in [30k-15, 30k+15] degrees measured from +Z toward +X; neighbours meet at the planes 30k+15 degrees. Do not offset or scale modules, otherwise the seams open.",
+    "5. Place the oval ground / pitch (imported separately) with its centre at (0,0,0); the oval fits with at least 10 m clearance to the inner barrier wall (radius 85 m).",
+    "6. Use the same four materials for all modules (GPU instancing / SRP Batcher). The twelve instances share meshes and materials.",
+    "7. Add physics yourself if needed (the assets contain no colliders): for example simple box/ramp colliders along each tier instead of mesh colliders on LOD0."
+  ],
+  "unity_import_notes": [
+    "no baked lighting; if lightmaps are baked, enable Generate Lightmap UVs on import",
+    "import base-colour textures as sRGB; normal maps as Normal Map; ORM maps linear",
+    "glTF vertex data is right-handed; the importer converts it, the wedge is mirror-symmetric so nothing changes"
   ],
   "limitations": [
-    "Open architectural surfaces are intentional; this is not a watertight engineering model.",
-    "A sampled ray test is not a game-engine navigation, collision, accessibility or safety certification.",
-    "Mixed LODs share boundary profiles but differ within their sections; LOD transitions can be visible.",
-    "No Unity Editor import, player build, mobile GPU/device profiling, lighting bake or gameplay test was performed."
+    "interior concourse behind the tunnels is not modelled",
+    "seats are textured, not modelled",
+    "the 12 modules form a perfect circle; the stadium is round, not oval"
   ]
 }
