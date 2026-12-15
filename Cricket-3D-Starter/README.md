@@ -3,7 +3,7 @@
 Open **this exact folder** (`Cricket-3D-Starter/`) with Unity Hub using Unity **6.3 LTS** (6000.3.x). Do not open repository root as the project.
 
 ## Quick setup on Satu's Mac
-1. Pull the draft integration branch after Rahul commits the three new Stadium GLBs.
+1. Pull the draft integration branch with the three new Stadium GLBs already included.
 2. Ensure installed Unity Editor matches `ProjectSettings/ProjectVersion.txt`; current PR baseline is `6000.3.0f1` and should be adjusted if Satu has a different 6000.3.x patch.
 3. Open this folder in Unity Hub. Package Manager resolves **glTFast 6.20.0** and **uGUI 2.0.0** from `Packages/manifest.json`.
 4. Wait for reimport. Fix **all red Console compilation errors** first.
@@ -17,6 +17,6 @@ Open **this exact folder** (`Cricket-3D-Starter/`) with Unity Hub using Unity **
 - Stadium GLB new geometry import and physics have **not** been tested on the Mac yet.
 - Physics/bowling code is an educational prototype, **not** a finished cricket game.
 - The integrated legacy `CricketGameManager` needs scene references in the Inspector before use; without references, the code now warns instead of proceeding.
-- The three updated Stadium GLB files must be uploaded to the draft integration branch before merging. Metadata and checksums were updated ahead of those binary files.
+- The three updated Stadium GLBs, metadata and checksums are already on this development branch. Still requires Unity visual/Play Mode verification.
 
 See repository root `docs/STADIUM_UPDATE.md`, `docs/REPOSITORY_AUDIT.md`, and `docs/ROADMAP.md` for details.
