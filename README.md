@@ -9,8 +9,8 @@ Open that subfolder in Unity Hub using **Unity 6.3 LTS (6000.3.x)**. Built-in Re
 ## Current status (14 Dec 2026)
 - Uploaded: organized cricket GLB assets, automatic prototype scene setup, prototype test scripts.
 - NOT verified: clean compilation in Unity 6.3, glTFast GLB import, scene generation, physics behavior, Android build.
-- Physics Engine V1 scripts were prepared separately but are **not present in this repository** at the time of this audit.
-- `CricketGameManager.cs` refers to `MeterSystem` and `BallController`, which are currently missing from the tracked repository. Resolve before Unity compilation can succeed.
+- Physics Engine V1 scripts are included in the draft integration PR, pending Unity compilation and Play tests.
+- `CricketGameManager.cs` originally lacked `MeterSystem` and `BallController`; the draft integration PR adds both but still requires compilation testing.
 - `CricketAutoSetup.cs` expects imported GLBs to be GameObjects. Install a Unity 6.3-compatible **glTFast** package before running the editor menu.
 - Do not run `Tools > Cricket 3D > Build Prototype` until the Console has **zero C# compilation errors**.
 
@@ -24,8 +24,8 @@ Open that subfolder in Unity Hub using **Unity 6.3 LTS (6000.3.x)**. Built-in Re
 ## Near-term acceptance checklist
 - [ ] Exact Unity Editor version confirmed on Satu's Mac.
 - [ ] Project opens with 0 compilation errors.
-- [ ] Missing `MeterSystem` and `BallController` references resolved.
-- [ ] GLB assets import with correct scale/materials.
+- [ ] Compile the newly added `MeterSystem` and `BallController` classes.
+- [ ] Upload the THREE updated Stadium GLBs on the draft branch before merging; verify correct scale/materials.
 - [ ] Automated cricket scene builds and saves.
 - [ ] Ball bowls/bounces in a repeatable Play test.
 - [ ] First Android APK runs on a test device.
