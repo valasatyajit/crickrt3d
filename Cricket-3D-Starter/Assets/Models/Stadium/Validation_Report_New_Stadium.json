@@ -1,0 +1,34 @@
+{
+  "asset": "New 30-degree Cricket Stadium Section",
+  "verified_on": "2026-12-15",
+  "validation_scope": "File format/container, declared byte size, glTF mesh primitives and triangle counts; no Unity render tests performed",
+  "result": "STRUCTURE_VALID_UNITY_PENDING",
+  "files": [
+    {
+      "name": "Cricket_Stadium_Section.glb",
+      "bytes": 2404700,
+      "meshes": 9,
+      "triangles": 11304,
+      "sha256": "77d7bd574994ca16fc3a999113e9578b883008938ac694e478cf4e8055b09bdc"
+    },
+    {
+      "name": "Cricket_Stadium_Section_LOD1.glb",
+      "bytes": 1320072,
+      "meshes": 9,
+      "triangles": 3084,
+      "sha256": "4b4767b29bf4a3fd40b116bac67c37ab2f3f534f24be208efa6c26e12fdd10bf"
+    },
+    {
+      "name": "Cricket_Stadium_Section_LOD2.glb",
+      "bytes": 304388,
+      "meshes": 8,
+      "triangles": 302,
+      "sha256": "39dc111257b7baf1b3149ac550f696ce95101047ee552ee16ffad337c89ea7fb"
+    }
+  ],
+  "notes": [
+    "New uploaded binary GLBs are not yet committed; compare checksums only after upload",
+    "No visual verification in Unity 6.3, no render profile / frame rate tests",
+    "Original legacy previews and Validation_Report.json belong to old stadium"
+  ]
+}

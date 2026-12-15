@@ -16,7 +16,7 @@ public static class CricketAutoSetup {
  static GameObject Model(string n, Transform parent, Vector3 pos, float yaw=0, int levels=1) {
  var root=new GameObject(n); root.transform.SetParent(parent,false); root.transform.localPosition=pos; root.transform.localRotation=Quaternion.Euler(0,yaw,0);
  var lods=new LOD[levels];
- for(int i=0;i<levels;i++) { var asset=Find(n+(i==0?"":"_LOD"+i)); var child=(GameObject)PrefabUtility.InstantiatePrefab(asset,root.transform); var rs=child.GetComponentsInChildren<Renderer>(true); if(rs.Length==0) throw new Exception("No renderers: "+n); lods[i]=new LOD(i==0?(levels==1?.01f:.55f):i==1?(levels==2?.01f:.16f):.01f,rs); }
+ for(int i=0;i<levels;i++) { var asset=Find(n+(i==0?"":"_LOD"+i)); var child=(GameObject)PrefabUtility.InstantiatePrefab(asset,root.transform); var rs=child.GetComponentsInChildren<Renderer>(true); if(rs.Length==0) throw new Exception("No renderers: "+n); float threshold = n=="Cricket_Stadium_Section" ? (i==0?.25f:i==1?.08f:.01f) : (i==0?(levels==1?.01f:.55f):i==1?(levels==2?.01f:.16f):.01f); lods[i]=new LOD(threshold,rs); }
  if(levels>1){var g=root.AddComponent<LODGroup>();g.SetLODs(lods);g.RecalculateBounds();} return root;
  }
  static void Box(GameObject o,Vector3 center,Vector3 size){var c=o.AddComponent<BoxCollider>();c.center=center;c.size=size;}
