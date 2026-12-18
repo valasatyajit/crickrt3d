@@ -2,7 +2,11 @@
 
 Open **this exact folder** (`Cricket-3D-Starter/`) with Unity Hub using Unity **6.3 LTS** (6000.3.x). Do not open repository root as the project.
 
-## Quick setup on Satu's Mac
+## Match Day · start here
+
+Use **Tools > Cricket 3D > Test Match Scoring**, then **Tools > Cricket 3D > Create Match Day** and press Play. See [Match Day guide](../docs/MATCH_DAY.md) for controls, private rooms, Android builds and validation limits.
+
+## Older prototype and physics demo on Satu's Mac
 1. Pull the draft integration branch with the three new Stadium GLBs already included.
 2. Ensure installed Unity Editor matches `ProjectSettings/ProjectVersion.txt`; current PR baseline is `6000.3.0f1` and should be adjusted if Satu has a different 6000.3.x patch.
 3. Open this folder in Unity Hub. Package Manager resolves **glTFast 6.20.0** and **uGUI 2.0.0** from `Packages/manifest.json`.
