@@ -1,7 +1,9 @@
 using UnityEngine;
 public class CricketStarter : MonoBehaviour {
  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
- static void StartGame(){ if(Object.FindAnyObjectByType<CricketPrototypeTest>()!=null || Object.FindAnyObjectByType<CricketStarter>()!=null)return; new GameObject("Cricket Starter").AddComponent<CricketStarter>(); }
+ static void StartGame(){ if(Object.FindAnyObjectByType<MatchDay.MatchController>()!=null ||
+ Object.FindAnyObjectByType<CricketSim.PhysicsTestController>()!=null ||
+ Object.FindAnyObjectByType<CricketPrototypeTest>()!=null || Object.FindAnyObjectByType<CricketStarter>()!=null)return; new GameObject("Cricket Starter").AddComponent<CricketStarter>(); }
  GameObject ball; Rigidbody body;
  GameObject Shape(PrimitiveType type,string name,Vector3 pos,Vector3 scale,Color color){var o=GameObject.CreatePrimitive(type);o.name=name;o.transform.position=pos;o.transform.localScale=scale;o.GetComponent<Renderer>().material.color=color;return o;}
  void Start(){
